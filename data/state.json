@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-11-30T10:38:50+00:00",
+ "last_scrape": "2026-11-30T23:44:31+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -11288,6 +11288,18 @@
    "title": "Cascina/Casale/Masseria in vendita a Greve in Chianti",
    "url": "https://www.colli-toscani.com/i-1467-vendita-cascinacasalemasseria-greve-in-chianti-lucolena/"
   },
+  "ce08535e502307c9": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-11-30T23:44:02+00:00",
+   "id": "ce08535e502307c9",
+   "mq": 60,
+   "price": 99000,
+   "source": "Soges",
+   "text": "Vendita 99.000 € Appartamento Figline e Incisa Valdarno - Viale a Monte 1 Camera 1 Bagno 60 mq",
+   "title": "Vendita 99.000 € Appartamento Figline e Incisa Valdarno - Viale a Monte 1 Camera 1 Bagno 60 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50728/"
+  },
   "ce4b1cc46ed260cc": {
    "also_on": [],
    "comune": "Montevarchi",
@@ -12979,6 +12991,18 @@
    "text": "VENDITA Appartamento Montevarchi (AR)",
    "title": "VENDITA Appartamento Montevarchi (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=892"
+  },
+  "f65869ed1efcdf0d": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-11-30T23:43:33+00:00",
+   "id": "f65869ed1efcdf0d",
+   "mq": 800,
+   "price": 295000,
+   "source": "Studio Immobiliare Balsimelli",
+   "text": "Primo piano Esclusiva Terranuova Bracciolini, via Pernina Terranuova Bracciolini Ville e Villette NOSTRA ESCLUSIVA - Via Pernina, in ottima zona residenziale, vendiamo una villetta indipendente con giardino e piscina. L'abitazione, disposta su 2 livelli oltre alla cantina che occupa tutto il piano seminterrato, è composta da cucinotto, sala da pranzo, soggiorno, ingresso/disimpegno e piccolo bagno…",
+   "title": "Primo piano Esclusiva Terranuova Bracciolini, via Pernina Terranuova Bracciolini Ville e Villette NOSTRA ESCLUSIVA - Via…",
+   "url": "https://www.immobiliarebalsimelli.net/immobili/terranuova-bracciolini-857-1534"
   },
   "f66051fd0d1daeb8": {
    "also_on": [],
