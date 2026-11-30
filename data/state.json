@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-11-29T19:12:15+00:00",
+ "last_scrape": "2026-11-30T01:31:05+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -2245,6 +2245,18 @@
    "text": "V 2601 Vendita 12 Appartamento ristrutturato a Montevarchi In vendita a Montevarchi Zona Centro In vendita a Montevarchi, nel cuore del centro, proponiamo un appartamento di 75 mq situato al primo piano di un contesto civile. Questo immobile, recentemente ristrutturato, si presenta in ottime condizioni e offre un ambiente accogliente e luminoso. La disposizione interna comprende quattro vani 75 Mq…",
    "title": "Appartamento <span class=condizioni>ristrutturato</span> a Montevarchi",
    "url": "https://www.immobiliarepiu.it/web/immobile_dettaglio.asp?cod_annuncio=2560650&language=ita"
+  },
+  "2aa16c177ea7b6dd": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-11-30T01:29:02+00:00",
+   "id": "2aa16c177ea7b6dd",
+   "mq": null,
+   "price": 650000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Splendida villa contemporanea bifamiliare con ampio giardino a Pestello, Montevarchi Montevarchi rif: 8701 400 6 13 5 € 650.000 dettagli",
+   "title": "Splendida villa contemporanea bifamiliare con ampio giardino a Pestello, Montevarchi",
+   "url": "https://centroimmobiliare.com/immobili/splendida-villa-contemporanea-bifamiliare-con-ampio-giardino-a-pestello-montevarchi/"
   },
   "2aa8796c4c19c411": {
    "also_on": [],
