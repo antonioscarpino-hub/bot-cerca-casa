@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-11-30T23:44:31+00:00",
+ "last_scrape": "2026-12-01T15:32:18+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -1093,6 +1093,18 @@
    "text": "Virtual tour € 149.000 Quadrilocale in vendita Figline E Incisa Valdarno, Via Lorenzo Pignotti - Figline Valdarno 4 locali 90 Mq 1 bagno",
    "title": "Virtual tour € 149.000 Quadrilocale in vendita Figline E Incisa Valdarno, Via Lorenzo Pignotti - Figline Valdarno 4 loca…",
    "url": "https://figlineeincisavaldarno1.tecnocasa.it/figline-e-incisa-valdarno/appartamenti-in-vendita-61300405"
+  },
+  "12dbbbd68c49ceff": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-01T15:30:09+00:00",
+   "id": "12dbbbd68c49ceff",
+   "mq": null,
+   "price": 298000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Elegante Casa Ristrutturata Montevarchi – pressi Ipercoop ESCLUSIVA Montevarchi rif: 8412 130 4 5 2 € 298.000 dettagli",
+   "title": "Elegante Casa Ristrutturata Montevarchi – pressi Ipercoop ESCLUSIVA",
+   "url": "https://centroimmobiliare.com/immobili/elegante-casa-ristrutturata-montevarchi-pressi-ipercoop-esclusiva/"
   },
   "139a900ae57bce74": {
    "also_on": [],
@@ -2920,6 +2932,18 @@
    "title": "dettaglio.php?id=342",
    "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=342"
   },
+  "377e51302e6a5e80": {
+   "also_on": [],
+   "comune": "Cavriglia",
+   "first_seen": "2026-12-01T15:30:09+00:00",
+   "id": "377e51302e6a5e80",
+   "mq": null,
+   "price": 560000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Cavriglia- pressi strada chianti NOSTRA ESCLUSIVA Cavriglia rif: 7195 246 5 8 2 € 560.000 dettagli",
+   "title": "Cavriglia- pressi strada chianti NOSTRA ESCLUSIVA",
+   "url": "https://centroimmobiliare.com/immobili/cavriglia-pressi-strada-chianti-nostra-esclusiva/"
+  },
   "37f7ff584e819019": {
    "also_on": [],
    "comune": "Cavriglia",
@@ -3411,6 +3435,18 @@
    "text": "Rif 6107 Villa bifamiliare a Figline e Incisa Valdarno Zona Poggiolino â¬ 410.000 FIGLINE - ZONA POGGIOLINO In contesto residenziale e signorile, proponiamo porzione/terratetto libera su tre lati di villetta bifamiliare, con 230 Mq 10 Vani 3 4 Continua",
    "title": "Rif 6107",
    "url": "https://www.studiociccarelli.com/web/immobile_dettaglio.asp?cod_annuncio=2585340&language=ita"
+  },
+  "4004abfdf1260696": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-01T15:32:02+00:00",
+   "id": "4004abfdf1260696",
+   "mq": 580,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Colonica Figline e Incisa Valdarno 580 mq ingresso indipendente Nel cuore della campagna toscana, tra natura, privacy e fascino rurale, pressi Gaville, interessante proprietà composta da due coloniche e due annessi oltre circa 30 580 mq 2965 € 520.000 Novità",
+   "title": "Colonica Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2965-colonica-figline-e-incisa-valdarno-gaville-580mq/"
   },
   "402251dadda14b71": {
    "also_on": [],
@@ -6342,6 +6378,18 @@
    "title": "Casa singola in vendita a Cavriglia",
    "url": "https://www.colli-toscani.com/i-1565-vendita-casa-singola-cavriglia/"
   },
+  "71a0577b507acb05": {
+   "also_on": [],
+   "comune": "Loro Ciuffenna",
+   "first_seen": "2026-12-01T15:30:09+00:00",
+   "id": "71a0577b507acb05",
+   "mq": null,
+   "price": 540000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Immobile del Mese Elegante Villa Moderna con Parco e Piscina a Loro Ciuffenna Loro Ciuffenna rif. immobile: 8232 252 4 3 Scopri questa splendida villa moderna in vendita nel cuore di Loro Ciuffenna, una delle località più affascinanti della Toscana. Situata 540.000€ tutti i dettagli",
+   "title": "Elegante Villa Moderna con Parco e Piscina a Loro Ciuffenna",
+   "url": "https://centroimmobiliare.com/immobili/elegante-villa-moderna-con-parco-e-piscina-a-loro-ciuffenna/"
+  },
   "71a7b7c2f96e929e": {
    "also_on": [],
    "comune": "Cavriglia",
@@ -6833,6 +6881,18 @@
    "text": "Primo piano Loro Ciuffenna, Zona residenziale Loro Ciuffenna Appartamenti 3 vani In ottima zona residenziale vicinissima al centro, vendesi appartamento posto al primo piano, accessibile sia da scala condominiale che da ascensore, e composto da ampia zona giorno con angolo cottura, disimpegno, 2 camere di cui una con balcone, bagno con doccia e ripostiglio. Ampio garage condominiale con posto auto…",
    "title": "Primo piano Loro Ciuffenna, Zona residenziale Loro Ciuffenna Appartamenti 3 vani In ottima zona residenziale vicinissima…",
    "url": "https://www.immobiliarebalsimelli.net/immobili/loro-ciuffenna-822-1499"
+  },
+  "793bc33ef163811e": {
+   "also_on": [],
+   "comune": "Laterina Pergine Valdarno",
+   "first_seen": "2026-12-01T15:30:09+00:00",
+   "id": "793bc33ef163811e",
+   "mq": null,
+   "price": 127000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Elegante Appartamento Quadrilocale in Oasi di Bandella Laterina Pergine Valdarno rif: 8542 110 2 4 € 127.000 dettagli",
+   "title": "Elegante Appartamento Quadrilocale in Oasi di Bandella",
+   "url": "https://centroimmobiliare.com/immobili/elegante-appartamento-quadrilocale-in-oasi-di-bandella/"
   },
   "79847658cdc10e79": {
    "also_on": [],
@@ -8346,6 +8406,18 @@
    "title": "Primo piano Esclusiva Bucine, Ambra, loc. Gavignano Bucine Terratetti, Porzioni di colonica Ambra, loc. Gavignano, vendi…",
    "url": "https://www.immobiliarebalsimelli.net/immobili/bucine-839-1516"
   },
+  "9543f435e6ac7601": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-01T15:29:57+00:00",
+   "id": "9543f435e6ac7601",
+   "mq": null,
+   "price": 179000,
+   "source": "Abita",
+   "text": "9910 Villetta a Schiera Montevarchi NOSTRA ESCLUSIVA 96 m 2 ingresso indipendente RIF. 9910 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 MONTEVARCHI – GINESTRA – NOSTRA ESCLUSIVA APPARTAMENTO IN VILLETTA 5 locali 2 camere 1 bagno 96 m 2 1 € 179.000 Novità",
+   "title": "Villetta a Schiera Montevarchi",
+   "url": "https://www.abitaimmobiliare.com/immobili/9910-villetta-a-schiera-montevarchi-ginestra-96mq/"
+  },
   "959cacd6ed331a47": {
    "also_on": [],
    "comune": "Radda in Chianti",
@@ -8429,6 +8501,18 @@
    "text": "in Vendita Visto ma aggiornato Cod. 1145 Villa in vendita a Figline e Incisa Valdarno Figline e Incisa Valdarno Brollo Figline Valdarno Brollo ottima casa unifamiliare inserita in contesto signorile residenziale libera su 4 lati per un totale di mq 300 circa .L'immobile si presenta ancora in buono stato di conservazione la proprietà e eseguito varie manutenzione fino ad una ristrutturazione comple…",
    "title": "Villa in vendita a Figline e Incisa Valdarno",
    "url": "https://www.colli-toscani.com/i-1810-vendita-villa-figline-e-incisa-valdarno-brollo/"
+  },
+  "972d0622f1fcbc5f": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-01T15:29:57+00:00",
+   "id": "972d0622f1fcbc5f",
+   "mq": null,
+   "price": 105000,
+   "source": "Abita",
+   "text": "9913 Appartamento Montevarchi NOSTRA ESCLUSIVA 70 m 2 RIF. 9913 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Montevarchi, Via Vespucci, in tranquilla zona residenziale, proponiamo in ESCLUSIVA 4 locali 2 camere 1 bagno 70 m 2 1 € 105.000 Novità",
+   "title": "Appartamento Montevarchi",
+   "url": "https://www.abitaimmobiliare.com/immobili/9913-appartamento-montevarchi-semicentrale-70mq/"
   },
   "975df3465bb07001": {
    "also_on": [],
@@ -9523,6 +9607,18 @@
    "text": "a/2716 Vendita 31 Appartamento ottime condizioni a Figline e Incisa Valdarno In vendita a Figline e Incisa Valdarno Zona Brollo RIF: A/2716 Figline e Incisa Valdarno, in campagna, in posizione panoramica e soleggiata, proponiamo ,IN ESCLUSIVA , appartamento con ingresso indipendente , in colonica, divisa in due appartamenti, sviluppato al piano terreno rialzato e composto da cucina con focolare ,s…",
    "title": "Appartamento <span class=condizioni>ottime condizioni</span> a Figline e Incisa Valdarno",
    "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2581402&language=ita"
+  },
+  "ae69b3b729c64bb3": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-01T15:30:09+00:00",
+   "id": "ae69b3b729c64bb3",
+   "mq": null,
+   "price": 460000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Nuova costruzione Villa indipendente Montevarchi rif: 7837 132 3 6 2 € 460.000 dettagli",
+   "title": "Nuova costruzione Villa indipendente",
+   "url": "https://centroimmobiliare.com/immobili/nuova-costruzione-villa-indipendente/"
   },
   "aed0e515efaf6f57": {
    "also_on": [],
@@ -11647,6 +11743,18 @@
    "text": "440.000 € Casa di campagna in vendita a Cavriglia Cavriglia prima periferia, vendiamo porzione di colonica suddivisa in due appartamenti L'appartamento… Scopri di più",
    "title": "Casa di campagna in vendita a Cavriglia",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2226/"
+  },
+  "d6f48f52e95aed42": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-01T15:32:05+00:00",
+   "id": "d6f48f52e95aed42",
+   "mq": 100,
+   "price": null,
+   "source": "Studio Ciccarelli & Partner",
+   "text": "Rif 6129 COMODO APPARTAMENTO CON DOPPIO GARAGE Figline e Incisa Valdarno Zona Figline Valdarno â¬ 217.000 FIGLINE - ZONA SEMICENTRALE Proponiamo appartamento al terzo ed ultimo piano di un condominio senza ascensore, l'immobile Ã¨ composto da ampio 100 Mq 5 Vani 2 3 Continua",
+   "title": "Rif 6129",
+   "url": "https://www.studiociccarelli.com/web/immobile_dettaglio.asp?cod_annuncio=2619311&language=ita"
   },
   "d72e50508645c6af": {
    "also_on": [],
