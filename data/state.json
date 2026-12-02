@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-01T15:32:18+00:00",
+ "last_scrape": "2026-12-02T13:18:59+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -770,6 +770,18 @@
    "title": "Vendita 155.000 € Appartamento Reggello - Matassino 2 Camere 1 Bagno 87 mq",
    "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50641/"
   },
+  "0cb403d8163d1d4b": {
+   "also_on": [],
+   "comune": "Rignano sull'Arno",
+   "first_seen": "2026-12-02T13:17:55+00:00",
+   "id": "0cb403d8163d1d4b",
+   "mq": null,
+   "price": null,
+   "source": "Immobiliare Firenze e Dintorni (Becattini)",
+   "text": "",
+   "title": "dettaglio.php?id=422",
+   "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=422"
+  },
   "0cddd3823481edca": {
    "also_on": [],
    "comune": "Bucine",
@@ -1513,6 +1525,18 @@
    "text": "in Vendita",
    "title": "Cascina/Casale/Masseria in vendita a Terranuova Bracciolini",
    "url": "https://www.colli-toscani.com/i-1861-vendita-cascinacasalemasseria-terranuova-bracciolini-castiglion-ubertini/"
+  },
+  "1cfb25edeb31fb45": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-02T13:18:55+00:00",
+   "id": "1cfb25edeb31fb45",
+   "mq": null,
+   "price": 67000,
+   "source": "Valdarno Affari",
+   "text": "Appartamento in vendita a San Giovanni Valdarno 0 67.000 € Vendita",
+   "title": "Appartamento in vendita a San Giovanni Valdarno",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2413/"
   },
   "1d394ed0bb645fd2": {
    "also_on": [],
@@ -2497,6 +2521,18 @@
    "text": "in Vendita Novità Cod. 1161 Capannone in vendita a Figline e Incisa Valdarno Figline e Incisa Valdarno Industriale Figline Valdarno interessante capannone di mq 4800 circa con ampio piazzale privato e accesso diretto ai servizi indicato per qualsiasi tipo di attività possibilità di trasformazione in parte in commerciale parte del capannone e alto 9 metri e parte 6 metri maggiori informazioni su co…",
    "title": "Capannone in vendita a Figline e Incisa Valdarno",
    "url": "https://www.colli-toscani.com/i-1827-vendita-capannone-figline-e-incisa-valdarno-industriale/"
+  },
+  "2f021c5f279690c3": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-02T13:18:26+00:00",
+   "id": "2f021c5f279690c3",
+   "mq": 75,
+   "price": 179000,
+   "source": "Soges",
+   "text": "Vendita 179.000 € Terratetto Reggello - Centro 2 Camere 2 Bagni 75 mq",
+   "title": "Vendita 179.000 € Terratetto Reggello - Centro 2 Camere 2 Bagni 75 mq",
+   "url": "https://www.soges.it/prodotto/terratetto-in-vendita-a-reggello-50724/"
   },
   "2f4d1dbaea88bad3": {
    "also_on": [],
