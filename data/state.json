@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-03T16:00:42+00:00",
+ "last_scrape": "2026-12-04T08:57:39+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -2521,6 +2521,18 @@
    "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Claudia Baldi 310.000 € Casa semindipendente in vendita a San Giovanni Valdarno, Campagna Via Borro Barulli 7 8 loc. 8 locali 228 mq 2 bagni multipiano Multipiano",
    "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Claudia Baldi 310.000 € Casa semindipendente in vendita a San…",
    "url": "https://ideale.remax.it/vendita-casa-semindipendente/san-giovanni-valdarno/campagna-31451034-130"
+  },
+  "2ea157becbc1aaa6": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-04T08:55:37+00:00",
+   "id": "2ea157becbc1aaa6",
+   "mq": 200,
+   "price": 290000,
+   "source": "RE/MAX Ideale 2",
+   "text": "Commercial REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 290.000 € Bar in vendita a Arezzo, Giovi-Ponte alla Chiassa 2 loc. 2 locali 200 mq 1 bagno p. terra Piano terra",
+   "title": "Commercial REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 290.000 € Bar in vendita a Arezzo,…",
+   "url": "https://ideale.remax.it/vendita-bar/arezzo/centro-31451046-40"
   },
   "2eadd1bd297ebd45": {
    "also_on": [],
@@ -5368,6 +5380,18 @@
    "title": "Appartamento Figline e Incisa Valdarno",
    "url": "https://www.studio21immobiliare.it/immobile/2925-appartamento-figline-e-incisa-valdarno-centro-incisa-in-val-darno-115mq/"
   },
+  "5dcab2bc25742f96": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-04T08:55:05+00:00",
+   "id": "5dcab2bc25742f96",
+   "mq": null,
+   "price": 145000,
+   "source": "Abita",
+   "text": "9918 Appartamento Terranuova Bracciolini 100 m 2 ingresso indipendente TERRANUOVA BRACCIOLINI – PERSIGNANO | DELIZIOSO TERRATETTO IN STILE TOSCANO, COMPLETAMENTE RISTRUTTURATO. Nel suggestivo borgo di Persignano, proponiamo in vendita un 4 locali 2 camere 2 bagni 100 m 2 1 € 145.000 Novità",
+   "title": "Appartamento Terranuova Bracciolini",
+   "url": "https://www.abitaimmobiliare.com/immobili/9918-appartamento-terranuova-bracciolini-persignano-100mq/"
+  },
   "5dfc03740cbdfaaf": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -7146,6 +7170,18 @@
    "title": "Villette a schiera in vendita a Figline e Incisa Valdarno",
    "url": "https://www.colli-toscani.com/i-1696-vendita-villette-a-schiera-figline-e-incisa-valdarno-viale-a-monte/"
   },
+  "7ba461c2d0559cdc": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-04T08:57:35+00:00",
+   "id": "7ba461c2d0559cdc",
+   "mq": null,
+   "price": 395000,
+   "source": "Valdarno Affari",
+   "text": "Villa in vendita a San Giovanni Valdarno 0 395.000 € Vendita",
+   "title": "Villa in vendita a San Giovanni Valdarno",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2416/"
+  },
   "7c17204d2622fddd": {
    "also_on": [],
    "comune": "Reggello",
@@ -8610,6 +8646,18 @@
    "title": "€ 25.000 Terreno in vendita Rignano Sull'Arno, Via Rignano sull'Arno 11120 Mq",
    "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/rignano-sull-arno/terreno-in-vendita-61265434"
   },
+  "96d1c108bc43c9ce": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-04T08:57:35+00:00",
+   "id": "96d1c108bc43c9ce",
+   "mq": null,
+   "price": 110000,
+   "source": "Valdarno Affari",
+   "text": "Appartamento in vendita a Terranuova Bracciolini 0 110.000 € Vendita",
+   "title": "Appartamento in vendita a Terranuova Bracciolini",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2415/"
+  },
   "96f838951f64a7bc": {
    "also_on": [],
    "comune": "Terranuova Bracciolini",
@@ -9296,6 +9344,18 @@
    "title": "appartamento con ingresso indipendente in vendita a Reggello",
    "url": "https://www.colli-toscani.com/i-1870-vendita-appartamento-con-ingresso-indipendente-reggello-rona/"
   },
+  "a3cf47ec4320f348": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-04T08:55:22+00:00",
+   "id": "a3cf47ec4320f348",
+   "mq": null,
+   "price": 129000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Appartamento Ristrutturato Montevarchi rif: 8704 87 2 3 1 € 129.000 dettagli",
+   "title": "Appartamento Ristrutturato",
+   "url": "https://centroimmobiliare.com/immobili/appartamento-ristrutturato/"
+  },
   "a450502250cb4eb4": {
    "also_on": [],
    "comune": "Greve in Chianti",
@@ -9871,6 +9931,18 @@
    "text": "€ 285.000 Appartamento in vendita a Castelfranco Piandiscò FAELLA - PORZIONE DI COLONICAIn ottima posizione, immerso nel verde del paese proponiamo in vendita appartamento in colonica di nuova costruzione, con... 85 mq 2 Camere 2 Bagni Cod. 140 Dettagli",
    "title": "Appartamento in vendita a Castelfranco Piandiscò",
    "url": "https://www.cadesoimmobiliare.it/i-140-vendita-appartamento-castelfranco-piandisco/"
+  },
+  "b0702dad258662c1": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-04T08:57:35+00:00",
+   "id": "b0702dad258662c1",
+   "mq": null,
+   "price": 148000,
+   "source": "Valdarno Affari",
+   "text": "villetta in vendita a Terranuova Bracciolini 0 148.000 € Vendita",
+   "title": "villetta in vendita a Terranuova Bracciolini",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2414/"
   },
   "b07a1d2fabe48c33": {
    "also_on": [],
@@ -10700,6 +10772,18 @@
    "title": "Appartamento ultimo piano",
    "url": "https://www.tdsimmobiliare.it/web/immobile_dettaglio.asp?cod_annuncio=2574894&language=ita"
   },
+  "bfb9fcba9d8adb14": {
+   "also_on": [],
+   "comune": "Rignano sull'Arno",
+   "first_seen": "2026-12-04T08:57:02+00:00",
+   "id": "bfb9fcba9d8adb14",
+   "mq": null,
+   "price": null,
+   "source": "Next Immobiliare",
+   "text": "Rif.: 1/0116 11 media APPARTAMENTI - INGRESSO INDIPENDENTE DICOMANO - DICOMANO (FI) in posizione tranquilla a 1 km dal centro di dicomano proponiamo appartamento con ingresso indipendente al piano terreno rialzato completamente ristrutturato composto da ingresso, cucina abitabile, due ... Vani: 3 Mq: 65 Prezzo vendita: â¬ 137.000",
+   "title": "DICOMANO - DICOMANO (FI)",
+   "url": "https://www.nextimmobiliare.it/0002/it/dettaglio.asp?idm=0002-1-011646328&pag=1&ID_A004=0&ID_A012=0&ID_A016=0&ID_A006=0&ID_A007=0&ID_A008=0&ID_A009=0&ID_A011=0&ID_A056=0&cifra1=0&cifra2=999999999&vani1=0&vani2=9999&superficie1=0&superficie2=99999999"
+  },
   "bfc6b00daa9d620d": {
    "also_on": [],
    "comune": "Rignano sull'Arno",
@@ -11347,6 +11431,18 @@
    "text": "Primo piano Esclusiva Loro Ciuffenna, via Firenze Loro Ciuffenna Appartamenti oltre 5 vani NOSTRA ESCLUSIVA - In via Firenze, in ottima zona residenziale, vendiamo bell'appartamento in bifamiliare posto ai piano terreno e primo, con ingresso indipendente e dotato di taverna al piano terreno. L'abitazione è così composta: al primo piano, con accesso da scala esterna, si trovano una zona giorno con…",
    "title": "Primo piano Esclusiva Loro Ciuffenna, via Firenze Loro Ciuffenna Appartamenti oltre 5 vani NOSTRA ESCLUSIVA - In via Fir…",
    "url": "https://www.immobiliarebalsimelli.net/immobili/loro-ciuffenna-855-1532"
+  },
+  "cba6397dfa0f5c1a": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-04T08:55:22+00:00",
+   "id": "cba6397dfa0f5c1a",
+   "mq": null,
+   "price": 137000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Appartamento trilocale ristrutturato e luminoso nel cuore di Figline Valdarno Figline e Incisa Valdarno rif: 8699 75 2 3 1 € 137.000 dettagli",
+   "title": "Appartamento trilocale ristrutturato e luminoso nel cuore di Figline Valdarno",
+   "url": "https://centroimmobiliare.com/immobili/appartamento-trilocale-ristrutturato-e-luminoso-nel-cuore-di-figline-valdarno/"
   },
   "cbcb072b2fc91591": {
    "also_on": [],
