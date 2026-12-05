@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-04T17:53:04+00:00",
+ "last_scrape": "2026-12-05T00:51:41+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -1597,6 +1597,18 @@
    "text": "2013 Vendita Riferimento 2013 5 Locali 3 Camere 2 Servizi 96 Mq Appartamento (Montevarchi) Montevarchi ? Zona Vespucci In una delle aree residenziali piÃ¹ richieste e apprezzate della citt... € 162.000 Vedi Dettagli",
    "title": "cerca Montevarchi APPARTAMENTO VENDITA",
    "url": "https://www.studiocasauno.com/immobile-montevarchi-_vendita_appartamento_2892834.html"
+  },
+  "1e9728a12fe1fccb": {
+   "also_on": [],
+   "comune": "Castelfranco Piandiscò",
+   "first_seen": "2026-12-05T00:51:13+00:00",
+   "id": "1e9728a12fe1fccb",
+   "mq": 75,
+   "price": 140000,
+   "source": "Soges",
+   "text": "Vendita 140.000 € Appartamento Castelfranco Piandiscò - Castelfranco Di Sopra Centro 2 Camere 2 Bagni 75 mq",
+   "title": "Vendita 140.000 € Appartamento Castelfranco Piandiscò - Castelfranco Di Sopra Centro 2 Camere 2 Bagni 75 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-castelfranco-piandisco-50731/"
   },
   "1eeb0d8c5c85131d": {
    "also_on": [],
@@ -4167,6 +4179,18 @@
    "text": "20 9822 Villetta a Schiera Montevarchi NOSTRA ESCLUSIVA 60 m 2 con giardino privato RIF. 9822 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Montevarchi, NOSTRA ESCLUSIVA, in caratteristico borgo a pochi km dal paese di 3 locali 2 camere 2 bagni 60 m 2 1 € 60.000 Novità",
    "title": "Villetta a Schiera Montevarchi",
    "url": "https://www.abitaimmobiliare.com/immobili/9822-villetta-a-schiera-montevarchi-levanella-60mq/"
+  },
+  "4b17fe2fa4b829bf": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-05T00:47:31+00:00",
+   "id": "4b17fe2fa4b829bf",
+   "mq": 40,
+   "price": 78000,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità Cod. 1225 Loft in vendita a Figline e Incisa Valdarno Figline e Incisa Valdarno Matassino Splendido loft in vendita a Figline e Incisa Valdarno, situato nella tranquilla zona di Matassino. L'immobile, libero al rogito, si trova al secondo piano di un edificio costruito nel 2000 e si presenta in ottimo stato di conservazione. Con una superficie complessiva di 40 mq e 35 mq calpest…",
+   "title": "Loft in vendita a Figline e Incisa Valdarno",
+   "url": "https://www.colli-toscani.com/i-1890-vendita-loft-figline-e-incisa-valdarno-matassino/"
   },
   "4bb4c561190d9921": {
    "also_on": [],
