@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-06T07:14:10+00:00",
+ "last_scrape": "2026-12-06T16:30:32+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -9859,6 +9859,18 @@
    "text": "A1075 Vendita 21 Appartamento ingresso indipendente con giardino In vendita a Montevarchi Zona Levanella In vendita a Montevarchi, nella tranquilla zona di Levanella, proponiamo un accogliente appartamento di 75 mq situato al piano terra. Questa soluzione, ideale per famiglie o coppie, si compone di 4 vani ben distribuiti, comprendenti due camere da letto, un bagno e una cucina semi abitabile. 75…",
    "title": "Appartamento ingresso indipendente con giardino",
    "url": "https://www.tdsimmobiliare.it/web/immobile_dettaglio.asp?cod_annuncio=2583602&language=ita"
+  },
+  "acd592b86618de67": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-06T16:30:29+00:00",
+   "id": "acd592b86618de67",
+   "mq": null,
+   "price": 190000,
+   "source": "Valdarno Affari",
+   "text": "190.000 € Appartamento in vendita a San Giovanni Valdarno San Giovanni Valdarno, in posizione UNICA nel pieno centro storico della cittadina,… Scopri di più",
+   "title": "Appartamento in vendita a San Giovanni Valdarno",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2291/"
   },
   "acfc544f604fe29b": {
    "also_on": [],
