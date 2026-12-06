@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-05T23:58:56+00:00",
+ "last_scrape": "2026-12-06T07:14:10+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -961,6 +961,18 @@
    "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 289.000 € Appartamento in vendita a Bagno a Ripoli, Grassina 7 loc. 7 locali 107 mq 2 bagni 1° p. 1° piano",
    "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 289.000 € Appartamento in vendita a Bagno a R…",
    "url": "https://ideale.remax.it/vendita-appartamento/bagno-a-ripoli/grassina-31451065-6"
+  },
+  "10aba8afb1d0ab90": {
+   "also_on": [],
+   "comune": "Bucine",
+   "first_seen": "2026-12-06T07:12:03+00:00",
+   "id": "10aba8afb1d0ab90",
+   "mq": null,
+   "price": 65000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Bucine loc Badia Agnano Bucine rif: 8702 80 2 4 1 € 65.000 dettagli",
+   "title": "Bucine loc Badia Agnano",
+   "url": "https://centroimmobiliare.com/immobili/bucine-loc-badia-agnano/"
   },
   "10d1f75716dcf822": {
    "also_on": [],
@@ -5019,6 +5031,18 @@
    "text": "830.000 € Capannone in vendita a Cortona Comune di Cortona, frazione Tavarnelle In ottima posizione con MASSIMA visibilità e comodo… Scopri di più",
    "title": "Capannone in vendita a Cortona",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2219/"
+  },
+  "5640001c895f659d": {
+   "also_on": [],
+   "comune": "Cavriglia",
+   "first_seen": "2026-12-06T07:11:47+00:00",
+   "id": "5640001c895f659d",
+   "mq": 400,
+   "price": 150000,
+   "source": "Abita",
+   "text": "9923 Unifamiliare Cavriglia NOSTRA ESCLUSIVA 60 m 2 con giardino privato e posto auto Cavriglia, vendiamo caratteristico fienile indipendente in pietra con 7.400 mq di terreno e uliveta. Immerso nella quiete delle colline di Cavriglia, conosciuta come la 2 locali 1 camera 1 bagno 60 m 2 1 € 150.000 Consigliato Novità",
+   "title": "Unifamiliare Cavriglia",
+   "url": "https://www.abitaimmobiliare.com/immobili/9923-unifamiliare-cavriglia-centro-60mq/"
   },
   "564a4dfbb48c7122": {
    "also_on": [],
@@ -13051,6 +13075,18 @@
    "text": "Appartamento in vendita a Figline e Incisa Valdarno 0 230.000 € Vendita",
    "title": "Appartamento in vendita a Figline e Incisa Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2398/"
+  },
+  "eb87daf4663f175a": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-06T07:12:03+00:00",
+   "id": "eb87daf4663f175a",
+   "mq": null,
+   "price": 125000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita San Giovanni Valdarno rif: 8705 80 2 3 € 125.000 dettagli",
+   "title": "San Giovanni Valdarno",
+   "url": "https://centroimmobiliare.com/immobili/597401-2/"
   },
   "ebbaac89e2d6bd5b": {
    "also_on": [],
