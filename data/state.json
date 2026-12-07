@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-07T04:11:52+00:00",
+ "last_scrape": "2026-12-07T15:48:17+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -2041,6 +2041,18 @@
    "text": "",
    "title": "dettaglio.php?id=390",
    "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=390"
+  },
+  "254a7b6e86a5dab9": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-07T15:46:13+00:00",
+   "id": "254a7b6e86a5dab9",
+   "mq": 236,
+   "price": null,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "Laboratorio in vendita San Giovanni Valdarno, Via Carlo Emilio Gadda 3 locali 236 Mq 2 bagni",
+   "title": "Laboratorio in vendita San Giovanni Valdarno, Via Carlo Emilio Gadda 3 locali 236 Mq 2 bagni",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/san-giovanni-valdarno/laboratorio-in-vendita-61138102"
   },
   "25e2ece20037f4a1": {
    "also_on": [],
@@ -7541,6 +7553,18 @@
    "text": "in Vendita",
    "title": "Casa singola in vendita a Figline e Incisa Valdarno",
    "url": "https://www.colli-toscani.com/i-1650-vendita-casa-singola-figline-e-incisa-valdarno-ponte-agli-stolli/"
+  },
+  "815b16e75cdf396d": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-07T15:45:50+00:00",
+   "id": "815b16e75cdf396d",
+   "mq": null,
+   "price": 40000,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità Cod. 303 Albergo/Hotel in vendita a Reggello Reggello Vallombrosa Reggello Saltino interessante colonia posta in bosco secolare in zona altamente panoramica con ottima esposizione al sole .La struttura un tempo colonia estiva si dispone in un unico corpo di fabbrica completamente da restaurare di fatto è stato chiesto un recupero al comune e nelle immagini trovate i rendering e l…",
+   "title": "Albergo/Hotel in vendita a Reggello",
+   "url": "https://www.colli-toscani.com/i-1373-vendita-albergohotel-reggello-vallombrosa/"
   },
   "816b1e81fce8d688": {
    "also_on": [],
