@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-09T02:11:01+00:00",
+ "last_scrape": "2026-12-09T15:08:32+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -8802,6 +8802,18 @@
    "title": "cerca San Giovanni Valdarno CASA INDIPENDENTE VENDITA",
    "url": "https://www.studiocasauno.com/immobile-san-giovanni-valdarno-_vendita_casa-indipendente_2887518.html"
   },
+  "942469a1e688743d": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-09T15:07:43+00:00",
+   "id": "942469a1e688743d",
+   "mq": 190,
+   "price": 430000,
+   "source": "Studio Immobiliare Balsimelli",
+   "text": "Primo piano Esclusiva Montevarchi, via Piave Montevarchi Ville e Villette NOSTRA ESCLUSIVA CONDIVISA - Via Piave, in ottima zona residenziale, vendiamo villa indipendente con ampio parco e garage. La villa, in ottime condizioni, si sviluppa su due livelli oltre ad un piano seminterrato nel quale si trovano 3 ampie cantine, un locale tecnico e una lavanderia. L’abitazione si compone al piano rialza…",
+   "title": "Primo piano Esclusiva Montevarchi, via Piave Montevarchi Ville e Villette NOSTRA ESCLUSIVA CONDIVISA - Via Piave, in ott…",
+   "url": "https://www.immobiliarebalsimelli.net/immobili/montevarchi-858-1535"
+  },
   "9448ffd10798e35e": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -12499,6 +12511,18 @@
    "text": "Riferimento 395 | Vendita Appartamento rustico a Lucolena (Chianti) Comune: Figline Valdarno Zona: Ponte Agli Stolli LUCOLENA - guarda video tour - nel centro del caratteristico borgo, in antica palazzina storica senza nessun condominio e vicino a tutti i servizi principali, proponiamo questo caratteristico 3 vani di circa 60 mq ristrutturato con ottime rifiniture rustiche da amatori quali travi e…",
    "title": "Appartamento rustico a Lucolena (Chianti)",
    "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=395"
+  },
+  "dc626f475aac34ee": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-09T15:06:37+00:00",
+   "id": "dc626f475aac34ee",
+   "mq": 130,
+   "price": 300000,
+   "source": "RE/MAX Ideale 2",
+   "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 300.000 € Rustico in vendita a Civitella in Val di Chiana, Pieve al Toppo 6 loc. 6 locali 130 mq 2 bagni p. terra Piano terra",
+   "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 300.000 € Rustico in vendita a Civitella in V…",
+   "url": "https://ideale.remax.it/vendita-rustico/civitella-in-val-di-chiana/san-zeno-puliciano-rigutino-31451063-12"
   },
   "dc6480496a8250a7": {
    "also_on": [],
