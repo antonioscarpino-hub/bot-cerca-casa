@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-10T05:52:06+00:00",
+ "last_scrape": "2026-12-10T22:19:39+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -327,7 +327,9 @@
    "url": "https://www.caseditoscana.com/ita/immobile/0-11/1159-campogialli---favolosa-villa-con-parco-e-piscina.html"
   },
   "054a08440d5d0966": {
-   "also_on": [],
+   "also_on": [
+    "Tecnocasa Studio Valdarno: https://figlineeincisavaldarno1.tecnocasa.it/reggello/appartamenti-in-vendita-61311252"
+   ],
    "comune": "Reggello",
    "first_seen": "2026-10-15T21:46:54+00:00",
    "id": "054a08440d5d0966",
@@ -12344,6 +12346,18 @@
    "title": "Colonica in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-889/"
   },
+  "d5a65d50432b5ba4": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-10T22:17:46+00:00",
+   "id": "d5a65d50432b5ba4",
+   "mq": 6500,
+   "price": 3300000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 3.300.000 Capannone in vendita Figline E Incisa Valdarno, Via Giacomo Brodolini - Lagaccioni 2 locali 6500 Mq",
+   "title": "€ 3.300.000 Capannone in vendita Figline E Incisa Valdarno, Via Giacomo Brodolini - Lagaccioni 2 locali 6500 Mq",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/figline-e-incisa-valdarno/capannone-in-vendita-61243687"
+  },
   "d5e4e557ac4d47be": {
    "also_on": [],
    "comune": "Reggello",
@@ -14047,6 +14061,18 @@
    "text": "Appartamento vendita Figline Valdarno",
    "title": "Appartamento-vendita-Figline-Valdarno",
    "url": "https://www.blustudioimmobiliare.it/-Appartamento-vendita-Figline-Valdarno_2842.html"
+  },
+  "fa0bd47ed524f4fa": {
+   "also_on": [],
+   "comune": "Greve in Chianti",
+   "first_seen": "2026-12-10T22:17:26+00:00",
+   "id": "fa0bd47ed524f4fa",
+   "mq": null,
+   "price": null,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita",
+   "title": "villa in vendita a Greve in Chianti",
+   "url": "https://www.colli-toscani.com/i-1287-vendita-villa-greve-in-chianti-panzano/"
   },
   "faa13f507b4a3395": {
    "also_on": [],
