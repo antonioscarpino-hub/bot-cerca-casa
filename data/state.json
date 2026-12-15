@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-14T15:29:45+00:00",
+ "last_scrape": "2026-12-15T12:15:07+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -603,6 +603,18 @@
    "text": "Vendita Ampio Appartamento in Vendita a Montevarchi – Levanella Montevarchi rif: 8693 90 2 4 € 90.000 dettagli",
    "title": "Ampio Appartamento in Vendita a Montevarchi – Levanella",
    "url": "https://centroimmobiliare.com/immobili/ampio-appartamento-in-vendita-a-montevarchi-levanella/"
+  },
+  "09cf98735bddcbeb": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-15T12:14:16+00:00",
+   "id": "09cf98735bddcbeb",
+   "mq": 120,
+   "price": 148000,
+   "source": "Studio Immobiliare Balsimelli",
+   "text": "Primo piano San Giovanni Valdarno, Pressi via Roma San Giovanni Valdarno Appartamenti 4 vani Pressi via Roma, vendiamo appartamento di oltre 120 mq, posto al secondo piano in piccolo condominio, composto da disimpegno di ingresso, cucina abitabile, soggiorno, 3 ampie camere matrimoniali, bagno, ulteriore bagno con antibagno. Al piano superiore si trovano 5 vani ad uso soffitta che ricoprono la ste…",
+   "title": "Primo piano San Giovanni Valdarno, Pressi via Roma San Giovanni Valdarno Appartamenti 4 vani Pressi via Roma, vendiamo a…",
+   "url": "https://www.immobiliarebalsimelli.net/immobili/san-giovanni-valdarno-859-1536"
   },
   "0a5ce945984a6207": {
    "also_on": [],
@@ -2800,6 +2812,18 @@
    "title": "Terreno Edificabile in vendita a Greve in Chianti",
    "url": "https://www.europa92immobiliare.it/i-24446704-vendita-terreno-edificabile-greve-in-chianti/"
   },
+  "2f90c5c3b0dc1d47": {
+   "also_on": [],
+   "comune": "Greve in Chianti",
+   "first_seen": "2026-12-15T12:14:21+00:00",
+   "id": "2f90c5c3b0dc1d47",
+   "mq": null,
+   "price": null,
+   "source": "Studio Immobiliare Becucci Bechelli",
+   "text": "Vendita 365.000 | Mq 110 | 4 Villa a Pisa Calambrone",
+   "title": "Vendita 365.000 | Mq 110 | 4 Villa a Pisa Calambrone",
+   "url": "https://www.immobiliarebecucci.it/dettaglio/Vendita_Villa_Pisa/943456"
+  },
   "2fb67ca4436b378a": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -4061,6 +4085,18 @@
    "text": "in Vendita Lusso",
    "title": "Villa in vendita a Castelfranco Piandiscò",
    "url": "https://www.colli-toscani.com/i-1296-vendita-villa-castelfranco-piandisco/"
+  },
+  "4589a0758da6ec0a": {
+   "also_on": [],
+   "comune": "Greve in Chianti",
+   "first_seen": "2026-12-15T12:14:21+00:00",
+   "id": "4589a0758da6ec0a",
+   "mq": null,
+   "price": null,
+   "source": "Studio Immobiliare Becucci Bechelli",
+   "text": "Vendita 157.000 | Mq 149 | 7 Appartamento a Montopoli in Val d'Arno San Romano",
+   "title": "Vendita 157.000 | Mq 149 | 7 Appartamento a Montopoli in Val d'Arno San Romano",
+   "url": "https://www.immobiliarebecucci.it/dettaglio/Vendita_Appartamento_Montopoli_in_Val_d_Arno/967215"
   },
   "45fb5634c9375e5a": {
    "also_on": [],
@@ -6932,6 +6968,18 @@
    "title": "Gaiole in Chianti complesso immobiliare",
    "url": "https://centroimmobiliare.com/immobili/gaiole-in-chianti-complesso-immobiliare/"
   },
+  "70c2ccd7d1c07746": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-15T12:12:54+00:00",
+   "id": "70c2ccd7d1c07746",
+   "mq": null,
+   "price": 230000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Elegante Appartamento Pentalocale in Vendita a Terranuova Bracciolini Terranuova Bracciolini rif: 8711 95 2 4 1 € 230.000 dettagli",
+   "title": "Elegante Appartamento Pentalocale in Vendita a Terranuova Bracciolini",
+   "url": "https://centroimmobiliare.com/immobili/elegante-appartamento-pentalocale-in-vendita-a-terranuova-bracciolini-2/"
+  },
   "70c50215ead0eda4": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -8275,6 +8323,18 @@
    "text": "Primo piano Terranuova Bracciolini, Castiglion Ubertini Terranuova Bracciolini Ville e Villette Castiglion Ubertini, vendiamo villa di nuova costruzione, allo stato grezzo. La villa è progettata per 2 unità abitative adiacenti disposte su un unico piano, ognuna composta da ampia zona giorno, 2 camere matrimoniali e 2 bagni (facilmente personalizzabili per le proprie esigenze), per un totale di 200…",
    "title": "Primo piano Terranuova Bracciolini, Castiglion Ubertini Terranuova Bracciolini Ville e Villette Castiglion Ubertini, ven…",
    "url": "https://www.immobiliarebalsimelli.net/immobili/terranuova-bracciolini-835-1512"
+  },
+  "87bfaab5fed700ad": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-15T12:13:20+00:00",
+   "id": "87bfaab5fed700ad",
+   "mq": 55,
+   "price": 125000,
+   "source": "Tecnocasa Studio San Giovanni Valdarno",
+   "text": "Virtual tour € 125.000 Quadrilocale in vendita San Giovanni Valdarno, Villaggi Ilva 4 locali 55 Mq 1 bagno",
+   "title": "Virtual tour € 125.000 Quadrilocale in vendita San Giovanni Valdarno, Villaggi Ilva 4 locali 55 Mq 1 bagno",
+   "url": "https://sangiovannivaldarno1.tecnocasa.it/san-giovanni-valdarno/appartamenti-in-vendita-61312609"
   },
   "87e63ff8352d8993": {
    "also_on": [],
