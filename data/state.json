@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-16T17:05:24+00:00",
+ "last_scrape": "2026-12-16T23:32:16+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -9717,6 +9717,18 @@
    "text": "310.000 € Porzione in vendita a San Giovanni Valdarno San Giovanni Valdarno, a circa 4 km dal paese circondato dalla campagna,… Scopri di più",
    "title": "Porzione in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2359/"
+  },
+  "9f45d3c1bb5ede71": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-16T23:28:55+00:00",
+   "id": "9f45d3c1bb5ede71",
+   "mq": 2800,
+   "price": 350000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 350.000 Albergo in vendita Reggello, Via San G. Gualberto - Saltino 90 locali 2800 Mq 80 bagni",
+   "title": "€ 350.000 Albergo in vendita Reggello, Via San G. Gualberto - Saltino 90 locali 2800 Mq 80 bagni",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/reggello/albergo-in-vendita-61205347"
   },
   "9f69597505edcaa4": {
    "also_on": [],
