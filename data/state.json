@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-15T12:15:07+00:00",
+ "last_scrape": "2026-12-16T06:02:41+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -11673,6 +11673,18 @@
    "text": "I nostri Immobili 50.000 € Locale commerciale in vendita a San Giovanni Valdarno Affittasi locale commerciale , zona centro , di 35 mq con bagno… Scopri di più 4.400.000 € Casale in vendita a Cavriglia Cavriglia, zona panoramica, vendiamo bellissimo casale in pietra con torre, per un… Scopri di più",
    "title": "I nostri Immobili",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-664/"
+  },
+  "c2063f8c7d83a150": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-16T06:00:51+00:00",
+   "id": "c2063f8c7d83a150",
+   "mq": 200,
+   "price": 447000,
+   "source": "RE/MAX Ideale 2",
+   "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Fabio Marianaccio 447.000 € Casa indipendente in vendita a Bucine, Badia a Ruoti 8 loc. 8 locali 200 mq 3 bagni 2 livelli Su due livelli",
+   "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Fabio Marianaccio 447.000 € Casa indipendente in vendita a Buc…",
+   "url": "https://ideale.remax.it/vendita-casa-indipendente/bucine/badia-a-ruoti-31451057-29"
   },
   "c23fad334a034664": {
    "also_on": [],
