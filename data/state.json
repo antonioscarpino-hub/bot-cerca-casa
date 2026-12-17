@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-17T10:36:04+00:00",
+ "last_scrape": "2026-12-17T16:59:42+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -85,6 +85,18 @@
    "text": "Villa in vendita Rignano sull'Arno",
    "title": "Villa-in-vendita-Rignano-sullArno",
    "url": "https://www.blustudioimmobiliare.it/-Villa-in-vendita-Rignano-sullArno_2856.html"
+  },
+  "0140081a198ed5f3": {
+   "also_on": [],
+   "comune": "Loro Ciuffenna",
+   "first_seen": "2026-12-17T16:56:29+00:00",
+   "id": "0140081a198ed5f3",
+   "mq": null,
+   "price": 580000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Prestigiosa villa panoramica con piscina e ampio giardino a Loro Ciuffenna ESCLUSIVA Loro Ciuffenna rif: 8712 450 5 9 3 € 580.000 dettagli",
+   "title": "Prestigiosa villa panoramica con piscina e ampio giardino a Loro Ciuffenna ESCLUSIVA",
+   "url": "https://centroimmobiliare.com/immobili/prestigiosa-villa-panoramica-con-piscina-e-ampio-giardino-a-loro-ciuffenna-esclusiva/"
   },
   "014feab4cb429b84": {
    "also_on": [],
@@ -1443,6 +1455,18 @@
    "text": "VENDITA Appartamento Pian di Sco (AR)",
    "title": "VENDITA Appartamento Pian di Sco (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=426"
+  },
+  "16f2fd7f37fe992f": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-17T16:56:29+00:00",
+   "id": "16f2fd7f37fe992f",
+   "mq": null,
+   "price": 170000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Affitto , Vendita Elegante Appartamento Ristrutturato – Terranuova Bracciolini Terranuova Bracciolini rif: 8708 95 2 3 1 € 170.000 dettagli",
+   "title": "Elegante Appartamento Ristrutturato – Terranuova Bracciolini",
+   "url": "https://centroimmobiliare.com/immobili/elegante-appartamento-ristrutturato-terranuova-bracciolini/"
   },
   "16f6e089c9f962d3": {
    "also_on": [],
@@ -5550,6 +5574,18 @@
    "title": "Villetta a Schiera Reggello",
    "url": "https://www.studio21immobiliare.it/immobile/2955-villetta-a-schiera-reggello-pietrapiana-180mq/"
   },
+  "590178c483e92d1c": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-17T16:56:15+00:00",
+   "id": "590178c483e92d1c",
+   "mq": null,
+   "price": null,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità",
+   "title": "Casa colonica in vendita a Massa Marittima",
+   "url": "https://www.colli-toscani.com/i-1888-vendita-casa-colonica-massa-marittima-prata/"
+  },
   "593b8a0b0d21867b": {
    "also_on": [],
    "comune": "Castelfranco Piandiscò",
@@ -5789,6 +5825,18 @@
    "text": "VENDITA 175.000 € CAVRIGLIA APPARTAMENTO in VENDITA RIF: V-2402 LocalitÃ Vacchereccia centro, in prossimitÃ dei principali servizi del paese, appartamento di nuova costruzione posto al primo ed ultimo piano di un c... 109 Mq superficie 2 camere 1 bagni 3 locali Vedi l'immobile",
    "title": "APPARTAMENTO in VENDITA",
    "url": "https://www.blustudioimmobiliare.it/APPARTAMENTO-VENDITA-CAVRIGLIA-VACCHERECCIA-_259038.html"
+  },
+  "5cfcc796eaa14fa7": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-17T16:58:14+00:00",
+   "id": "5cfcc796eaa14fa7",
+   "mq": 144,
+   "price": null,
+   "source": "BluStudio Immobiliare",
+   "text": "VENDITA 350.000 â¬ FIGLINE E INCISA VALDARNO VILLA A SCHIERA in VENDITA RIF: V-2478 In zona semicentrale di Figline Valdarno, proponiamo in vendita una spaziosa villetta a schiera disposta su tre livelli, ideale per chi desidera ambie... 144 Mq superficie 3 camere 2 bagni 7 locali Vedi l'immobile",
+   "title": "VILLA A SCHIERA in VENDITA",
+   "url": "https://www.blustudioimmobiliare.it/villa-a-schiera-vendita-figline-e-incisa-valdarno-stecco_62554.html"
   },
   "5d62f078e285959b": {
    "also_on": [],
@@ -6668,7 +6716,8 @@
   },
   "6acf9209d1c305bd": {
    "also_on": [
-    "Soges: https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50666/"
+    "Soges: https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50666/",
+    "Soges: https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50778-1/"
    ],
    "comune": "Figline e Incisa Valdarno",
    "first_seen": "2026-10-11T19:43:26+00:00",
@@ -9032,6 +9081,18 @@
    "title": "Cavriglia (AR) centrale 4 vani € 110.000,00 Rif. 1580",
    "url": "https://www.armandobecattiniimmobiliare.it/?p=5083"
   },
+  "90ce72d4afef0b55": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-17T16:56:39+00:00",
+   "id": "90ce72d4afef0b55",
+   "mq": 185,
+   "price": 142800,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 142.800 Capannone in vendita Reggello, Via II giugno 6 locali 185 Mq 1 bagno",
+   "title": "€ 142.800 Capannone in vendita Reggello, Via II giugno 6 locali 185 Mq 1 bagno",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/reggello/capannone-in-vendita-61216707"
+  },
   "90fb977abe679c4d": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -10378,6 +10439,18 @@
    "title": "VENDITA Appartamento Montevarchi (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=644"
   },
+  "aa062b233b45d783": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-17T16:59:41+00:00",
+   "id": "aa062b233b45d783",
+   "mq": 140,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2738 Vendita 17 Terratetto ottime condizioni a Reggello In vendita a Reggello Zona Cascia RIF: A/2660 NOSTRA ESCLUSIVA, Reggello, in localitÃ Cascia proponiamo bella villetta a schiera di recente costruzione, trattasi di terratetto su tre livelli con accesso da resede esclusivo, cosi articolato : al piano terra soggiorno con termo camino, cucina con affaccio sul terrazzo e servizio 140 Mq - 5 Va…",
+   "title": "Terratetto <span class=condizioni>ottime condizioni</span> a Reggello",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2622840&language=ita"
+  },
   "aa198e5740b5629c": {
    "also_on": [],
    "comune": "Reggello",
@@ -10929,6 +11002,18 @@
    "text": "€ 390.000 Laboratorio in vendita Figline E Incisa Valdarno, Via R. Scotellaro - Massa 14 locali 900 Mq 3 bagni",
    "title": "€ 390.000 Laboratorio in vendita Figline E Incisa Valdarno, Via R. Scotellaro - Massa 14 locali 900 Mq 3 bagni",
    "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/figline-e-incisa-valdarno/laboratorio-in-vendita-61183532"
+  },
+  "b5a46a4d8c30af62": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-17T16:59:11+00:00",
+   "id": "b5a46a4d8c30af62",
+   "mq": 96,
+   "price": 255000,
+   "source": "Soges",
+   "text": "Vendita 255.000 € Appartamento Figline e Incisa Valdarno - Gaville 3 Camere 2 Bagni 96 mq",
+   "title": "Vendita 255.000 € Appartamento Figline e Incisa Valdarno - Gaville 3 Camere 2 Bagni 96 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50778-3/"
   },
   "b5a4a5f645784726": {
    "also_on": [],
