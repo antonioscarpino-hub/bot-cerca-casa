@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-16T23:32:16+00:00",
+ "last_scrape": "2026-12-17T03:36:36+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -4937,6 +4937,18 @@
    "text": "in Vendita Lusso",
    "title": "Cascina/Casale/Masseria in vendita a Cetona",
    "url": "https://www.colli-toscani.com/i-1862-vendita-cascinacasalemasseria-cetona-belverde/"
+  },
+  "5134794863fa7bc6": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-17T03:32:36+00:00",
+   "id": "5134794863fa7bc6",
+   "mq": null,
+   "price": 128000,
+   "source": "Abita",
+   "text": "9929 Villetta a Schiera Terranuova Bracciolini 160 m 2 con giardino privato e garage RIF. 9929 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Terranuova Bracciolini, a 2km dal centro palazzina a terratetto sviluppatasi su più 8 locali 3 camere 2 bagni 160 m 2 1 € 128.000 Novità",
+   "title": "Villetta a Schiera Terranuova Bracciolini",
+   "url": "https://www.abitaimmobiliare.com/immobili/9929-villetta-a-schiera-terranuova-bracciolini-tasso-160mq/"
   },
   "514822004ec39d95": {
    "also_on": [],
