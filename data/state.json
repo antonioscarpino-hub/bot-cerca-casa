@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-17T03:36:36+00:00",
+ "last_scrape": "2026-12-17T10:36:04+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -6114,6 +6114,18 @@
    "title": "Rustico Ruderale in Vendita a Castelfranco Piandiscò – Un’Occasione da Non Perdere!",
    "url": "https://centroimmobiliare.com/immobili/rustico-ruderale-in-vendita-a-castelfranco-piandisco-unoccasione-da-non-perdere/"
   },
+  "63327efbd93f8bf2": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-17T10:35:44+00:00",
+   "id": "63327efbd93f8bf2",
+   "mq": 245,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "35 Villetta a Schiera Montevarchi 245 mq con giardino privato e garage Montevarchi – Loc. Moncioni, in posizione residenziale, tranquilla e panoramica, proponiamo in vendita una splendida villa caposchiera di circa 200 mq, 245 mq 7 locali 4 camere 2974 € 480.000 Novità",
+   "title": "Villetta a Schiera Montevarchi",
+   "url": "https://www.studio21immobiliare.it/immobile/2974-villetta-a-schiera-montevarchi-moncioni-245mq/"
+  },
   "63679169154ae6d1": {
    "also_on": [],
    "comune": "Terranuova Bracciolini",
@@ -7952,6 +7964,18 @@
    "title": "Terreno in vendita a Cavriglia",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2351/"
   },
+  "8042a4e93a34dae3": {
+   "also_on": [],
+   "comune": "Laterina Pergine Valdarno",
+   "first_seen": "2026-12-17T10:33:21+00:00",
+   "id": "8042a4e93a34dae3",
+   "mq": 85,
+   "price": 79200,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "Virtual tour € 79.200 Capannone in vendita Pergine Valdarno, Via Dante Alighieri 3 locali 85 Mq 1 bagno",
+   "title": "Virtual tour € 79.200 Capannone in vendita Pergine Valdarno, Via Dante Alighieri 3 locali 85 Mq 1 bagno",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/pergine-valdarno/capannone-in-vendita-61207678"
+  },
   "805104d910be9feb": {
    "also_on": [],
    "comune": "Rignano sull'Arno",
@@ -9705,6 +9729,18 @@
    "text": "Appartamento in vendita a San Giovanni Valdarno 0 150.000 € Vendita",
    "title": "Appartamento in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2386/"
+  },
+  "9dd82dfd1e45b3e4": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-17T10:35:44+00:00",
+   "id": "9dd82dfd1e45b3e4",
+   "mq": 115,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Appartamento Figline e Incisa Valdarno 115 mq con garage Incisa Valdarno, all’interno di un complesso residenziale, ampio appartamento disposto su due livelli in ottime condizioni. L’immobile è composto al piano 115 mq 5 locali 2 camere 2975 € 239.000 Novità",
+   "title": "Appartamento Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2975-appartamento-figline-e-incisa-valdarno-burchio-115mq/"
   },
   "9e06e87bfc36c4ff": {
    "also_on": [],
@@ -14013,6 +14049,18 @@
    "text": "VENDITA Appartamento San Giovanni Valdarno (AR)",
    "title": "VENDITA Appartamento San Giovanni Valdarno (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=549"
+  },
+  "ee6af81836082b7a": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-17T10:35:44+00:00",
+   "id": "ee6af81836082b7a",
+   "mq": 135,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Appartamento Figline e Incisa Valdarno 135 mq con giardino privato e garage Figline e Incisa V.no, appartamento di ampia metratura posto al piano terreno e composto da soggiorno-sala pranzo con cucinotto, due camere da letto e doppi servizi oltre Immobile Classe A1 135 mq 4 locali 2 camere 2977 € 268.000 Novità",
+   "title": "Appartamento Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2977-appartamento-figline-e-incisa-valdarno-burchio-135mq/"
   },
   "eebf154b9b882d5c": {
    "also_on": [],
