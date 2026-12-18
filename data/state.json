@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-18T00:50:21+00:00",
+ "last_scrape": "2026-12-18T06:26:24+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -1840,6 +1840,18 @@
    "title": "VENDITA Terratetto Terranuova Bracciolini (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=883"
   },
+  "1f503157577d3a5d": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-18T06:24:14+00:00",
+   "id": "1f503157577d3a5d",
+   "mq": null,
+   "price": 30000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Attività Commerciale in Vendita a Terranuova Bracciolini – Opportunità Unica! Terranuova Bracciolini rif: 8714 120 3 2 € 30.000 dettagli",
+   "title": "Attività Commerciale in Vendita a Terranuova Bracciolini – Opportunità Unica!",
+   "url": "https://centroimmobiliare.com/immobili/attivita-commerciale-in-vendita-a-terranuova-bracciolini-opportunita-unica/"
+  },
   "1f630cdba5410061": {
    "also_on": [],
    "comune": "San Giovanni Valdarno",
@@ -1923,6 +1935,18 @@
    "text": "A/2730 Vendita 36 Appartamento ottime condizioni a Reggello In vendita a Reggello Zona Montanino Rif.A/2730 A cinque minuti dal casello dell'autostrada di Incisa Valdarno, in localitÃ Montanino, proponiamo ottimo appartamento con ingresso semindipendente, molto luminoso e panoramico, dotato di aria condizionata, composto da soggiorno con angolo cottura, camera da letto matrimoniale con cabina 95 M…",
    "title": "Appartamento <span class=condizioni>ottime condizioni</span> a Reggello",
    "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2607694&language=ita"
+  },
+  "2088ad342002d29d": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-18T06:23:58+00:00",
+   "id": "2088ad342002d29d",
+   "mq": null,
+   "price": 82000,
+   "source": "Abita",
+   "text": "9934 Appartamento Montevarchi 50 m 2 con garage RIF. 9934 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Montevarchi, al piano primo di palazzina in ottimo sta to di manutenzione, 2 locali 1 camera 1 bagno 50 m 2 € 82.000 Novità",
+   "title": "Appartamento Montevarchi",
+   "url": "https://www.abitaimmobiliare.com/immobili/9934-appartamento-montevarchi-semicentrale-50mq/"
   },
   "21049d7d008daaf8": {
    "also_on": [],
@@ -3089,6 +3113,18 @@
    "text": "10 9760 Appartamento Figline e Incisa Valdarno 110 m 2 con garage RIF. 9760 Figline Valdarno, a due passi dalla stazione ferroviaria e dai principali servizi, in palazzina bifamiliare con tetto e facciate ristrutturati, proponiamo in 5 locali 3 camere 1 bagno 110 m 2 2 € 220.000",
    "title": "Appartamento Figline e Incisa Valdarno",
    "url": "https://www.abitaimmobiliare.com/immobili/9760-appartamento-figline-e-incisa-valdarno-stazione-figline-valdarno-110mq/"
+  },
+  "333695d634a9ec09": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-18T06:23:58+00:00",
+   "id": "333695d634a9ec09",
+   "mq": null,
+   "price": 239000,
+   "source": "Abita",
+   "text": "9931 Appartamento Figline e Incisa Valdarno 115 m 2 con garage RIF. 9931 Figline e Incisa Valdarno – Località Burchio, appartamento su due livelli con terrazze e garage In piacevole contesto residenziale, proponiamo in vendita 4 locali 2 camere 2 bagni 115 m 2 2 € 239.000 Novità",
+   "title": "Appartamento Figline e Incisa Valdarno",
+   "url": "https://www.abitaimmobiliare.com/immobili/9931-appartamento-figline-e-incisa-valdarno-burchio-115mq/"
   },
   "3336f0dde32ab186": {
    "also_on": [],
@@ -5430,6 +5466,18 @@
    "title": "Vendita 175.000 € Appartamento Figline e Incisa Valdarno - Ponte agli Stolli 1 Camera 1 Bagno 80 mq",
    "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-figline-e-incisa-valdarno-50653/"
   },
+  "566faf37f13e93b8": {
+   "also_on": [],
+   "comune": "Cavriglia",
+   "first_seen": "2026-12-18T06:23:58+00:00",
+   "id": "566faf37f13e93b8",
+   "mq": null,
+   "price": 95000,
+   "source": "Abita",
+   "text": "9932 Appartamento Cavriglia NOSTRA ESCLUSIVA 115 m 2 ingresso indipendente e garage A Castelnuovo dei Sabbioni, in un contesto tranquillo, proponiamo IN ESCLUSIVA un ampio e luminoso appartamento posto al piano terra rialzato, ideale per chi desidera 5 locali 2 camere 2 bagni 115 m 2 1 € 95.000 Consigliato Novità",
+   "title": "Appartamento Cavriglia",
+   "url": "https://www.abitaimmobiliare.com/immobili/9932-appartamento-cavriglia-castelnuovo-dei-sabbioni-115mq/"
+  },
   "5738d73d5de38f43": {
    "also_on": [],
    "comune": "Reggello",
@@ -5873,6 +5921,18 @@
    "text": "9918 Appartamento Terranuova Bracciolini 100 m 2 ingresso indipendente TERRANUOVA BRACCIOLINI – PERSIGNANO | DELIZIOSO TERRATETTO IN STILE TOSCANO, COMPLETAMENTE RISTRUTTURATO. Nel suggestivo borgo di Persignano, proponiamo in vendita un 4 locali 2 camere 2 bagni 100 m 2 1 € 145.000 Novità",
    "title": "Appartamento Terranuova Bracciolini",
    "url": "https://www.abitaimmobiliare.com/immobili/9918-appartamento-terranuova-bracciolini-persignano-100mq/"
+  },
+  "5de7ece508198a4f": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-18T06:23:58+00:00",
+   "id": "5de7ece508198a4f",
+   "mq": null,
+   "price": 160000,
+   "source": "Abita",
+   "text": "9933 Appartamento Terranuova Bracciolini 95 m 2 RIF. 9933 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Terranuova Bracciolini – Appartamento ristrutturato in palazzo storico Nel cuore 4 locali 2 camere 1 bagno 95 m 2 € 160.000 Novità",
+   "title": "Appartamento Terranuova Bracciolini",
+   "url": "https://www.abitaimmobiliare.com/immobili/9933-appartamento-terranuova-bracciolini-centro-95mq/"
   },
   "5dfc03740cbdfaaf": {
    "also_on": [],
@@ -12274,6 +12334,18 @@
    "text": "€ 200.000 Capannone in vendita San Giovanni Valdarno, Via carlo emilio gadda 4 locali 376 Mq 4 bagni",
    "title": "€ 200.000 Capannone in vendita San Giovanni Valdarno, Via carlo emilio gadda 4 locali 376 Mq 4 bagni",
    "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/san-giovanni-valdarno/capannone-in-vendita-61280170"
+  },
+  "c880e628ba34790b": {
+   "also_on": [],
+   "comune": "Castelfranco Piandiscò",
+   "first_seen": "2026-12-18T06:26:07+00:00",
+   "id": "c880e628ba34790b",
+   "mq": 100,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Colonica Castelfranco Piandiscò 100 mq con giardino privato e garage Figline Valdarno – Matassino – Porzione di ex-fienile di recente ristrutturazione distribuito su 2 livelli e libero su 3 lati. Al piano terra è composto da 100 mq 4 locali 2 camere 2979 € 232.000 Novità",
+   "title": "Colonica Castelfranco Piandiscò",
+   "url": "https://www.studio21immobiliare.it/immobile/2979-colonica-castelfranco-piandisco-matassino-100mq/"
   },
   "c8b685c4cb3a00dc": {
    "also_on": [],
