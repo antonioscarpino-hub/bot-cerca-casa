@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-18T13:24:53+00:00",
+ "last_scrape": "2026-12-18T18:26:02+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -14374,6 +14374,18 @@
    "text": "",
    "title": "dettaglio.php?id=423",
    "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=423"
+  },
+  "f08534aaf9e5188b": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-18T18:25:34+00:00",
+   "id": "f08534aaf9e5188b",
+   "mq": 82,
+   "price": 270000,
+   "source": "Soges",
+   "text": "Vendita 270.000 € Appartamento Reggello - Cascia 2 Camere 2 Bagni 82 mq",
+   "title": "Vendita 270.000 € Appartamento Reggello - Cascia 2 Camere 2 Bagni 82 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50777/"
   },
   "f0df45a92cc040a1": {
    "also_on": [],
