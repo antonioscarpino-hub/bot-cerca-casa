@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-18T06:26:24+00:00",
+ "last_scrape": "2026-12-18T13:24:53+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -7004,6 +7004,18 @@
    "text": "1.150.000 € Colonica in vendita a Cavriglia Cavriglia pressi, vendiamo colonica leopoldina di mq 350, completamente e finemente ristrutturata… Scopri di più",
    "title": "Colonica in vendita a Cavriglia",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-714/"
+  },
+  "6eaba19b565cf191": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-18T13:24:27+00:00",
+   "id": "6eaba19b565cf191",
+   "mq": 65,
+   "price": 60000,
+   "source": "Soges",
+   "text": "Asta 60.000 € Aste Reggello 2 Camere 1 Bagno 65 mq",
+   "title": "Asta 60.000 € Aste Reggello 2 Camere 1 Bagno 65 mq",
+   "url": "https://www.soges.it/prodotto/villa-in-vendita-a-reggello-50780/"
   },
   "6ec14f3f55eec70c": {
    "also_on": [],
