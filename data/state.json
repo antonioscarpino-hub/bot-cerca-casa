@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-19T01:45:23+00:00",
+ "last_scrape": "2026-12-19T07:42:29+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -567,6 +567,18 @@
    "text": "Virtual tour € 200.000 Quadrilocale in vendita San Giovanni Valdarno, Via Pier della Francesca - Oltrarno 4 locali 68 Mq 2 bagni",
    "title": "Virtual tour € 200.000 Quadrilocale in vendita San Giovanni Valdarno, Via Pier della Francesca - Oltrarno 4 locali 68 Mq…",
    "url": "https://sangiovannivaldarno1.tecnocasa.it/san-giovanni-valdarno/appartamenti-in-vendita-61184673"
+  },
+  "091f6c766d10e562": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-19T07:40:12+00:00",
+   "id": "091f6c766d10e562",
+   "mq": null,
+   "price": 200000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Terranuova Bracciolini 7 km Terranuova Bracciolini rif: 8716 700 15 15 4 € 200.000 dettagli",
+   "title": "Terranuova Bracciolini 7 km",
+   "url": "https://centroimmobiliare.com/immobili/terranuova-bracciolini-7-km/"
   },
   "09386995c3e8fba5": {
    "also_on": [],
@@ -4337,6 +4349,18 @@
    "text": "7 9821 Villetta a Schiera Reggello 110 m 2 con giardino privato e posto auto RIF. 9821 Reggello, in zona residenziale non lontano dal centro, proponiamo in vendita terratetto centrale facente parte di un complesso trifamiliare in corso di Immobile Classe A1 4 locali 2 camere 2 bagni 110 m 2 1 € 260.000 Novità",
    "title": "Villetta a Schiera Reggello",
    "url": "https://www.abitaimmobiliare.com/immobili/9821-villetta-a-schiera-reggello-centro-110mq/"
+  },
+  "48a503733b73e942": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-19T07:42:11+00:00",
+   "id": "48a503733b73e942",
+   "mq": 245,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Villetta a Schiera Montevarchi 245 mq con giardino privato e garage Montevarchi – Loc. Moncioni, in posizione residenziale, tranquilla e panoramica, proponiamo in vendita una splendida villa caposchiera di circa 200 mq, 245 mq 7 locali 4 camere 2980 € 480.000 Novità",
+   "title": "Villetta a Schiera Montevarchi",
+   "url": "https://www.studio21immobiliare.it/immobile/2980-villetta-a-schiera-montevarchi-moncioni-245mq/"
   },
   "48c8032e110a8ba7": {
    "also_on": [],
@@ -9404,6 +9428,18 @@
    "text": "9910 Villetta a Schiera Montevarchi NOSTRA ESCLUSIVA 96 m 2 ingresso indipendente RIF. 9910 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 MONTEVARCHI – GINESTRA – NOSTRA ESCLUSIVA APPARTAMENTO IN VILLETTA 5 locali 2 camere 1 bagno 96 m 2 1 € 179.000 Novità",
    "title": "Villetta a Schiera Montevarchi",
    "url": "https://www.abitaimmobiliare.com/immobili/9910-villetta-a-schiera-montevarchi-ginestra-96mq/"
+  },
+  "956ce17209941b06": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-19T07:40:12+00:00",
+   "id": "956ce17209941b06",
+   "mq": null,
+   "price": null,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Posto Auto in Vendita a Montevarchi – Ottima Opportunità Montevarchi rif: 8715 12 € 8.000 dettagli",
+   "title": "Posto Auto in Vendita a Montevarchi – Ottima Opportunità",
+   "url": "https://centroimmobiliare.com/immobili/posto-auto-in-vendita-a-montevarchi-ottima-opportunita/"
   },
   "959cacd6ed331a47": {
    "also_on": [],
@@ -14938,6 +14974,18 @@
    "text": "Appartamento Figline e Incisa Valdarno 115 mq con garage Figline Valdarno, nel centro storico, ampio appartamento di circa 100 mq finemente ristrutturato posto al primo piano accessoriato di due terrazze, garage e cantina. 115 mq 4 locali 2 camere 2956 € 248.000 Novità",
    "title": "Appartamento Figline e Incisa Valdarno",
    "url": "https://www.studio21immobiliare.it/immobile/2956-appartamento-figline-e-incisa-valdarno-centro-figline-valdarno-115mq/"
+  },
+  "fcccc2f9bfc150fa": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-19T07:42:11+00:00",
+   "id": "fcccc2f9bfc150fa",
+   "mq": 150,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Villetta a Schiera Figline e Incisa Valdarno 150 mq con giardino privato e garage Figline e Incisa Valdarno, in zona residenziale e tranquilla, con affacci sul verde, villetta a schiera centrale distribuita su 3 livelli con ingresso indipendente e 150 mq 9 locali 3 camere 2978 € 350.000 Novità",
+   "title": "Villetta a Schiera Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2978-villetta-a-schiera-figline-e-incisa-valdarno-stecco-150mq/"
   },
   "fce66d1948009aae": {
    "also_on": [],
