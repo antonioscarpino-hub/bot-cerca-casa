@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-21T05:01:30+00:00",
+ "last_scrape": "2026-12-21T12:54:07+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -13354,6 +13354,18 @@
    "text": "in Vendita Lusso",
    "title": "Casa colonica in vendita a Castelfranco Piandiscò",
    "url": "https://www.colli-toscani.com/i-1856-vendita-casa-colonica-castelfranco-piandisco/"
+  },
+  "dd2a38b4ca6f2e8b": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-21T12:53:41+00:00",
+   "id": "dd2a38b4ca6f2e8b",
+   "mq": 115,
+   "price": 315000,
+   "source": "Soges",
+   "text": "Vendita 315.000 € Appartamento Reggello - Centro 3 Camere 2 Bagni 115 mq",
+   "title": "Vendita 315.000 € Appartamento Reggello - Centro 3 Camere 2 Bagni 115 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50779/"
   },
   "dd40c3c3fb438c21": {
    "also_on": [],
