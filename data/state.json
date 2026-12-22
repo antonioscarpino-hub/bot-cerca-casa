@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-22T02:54:56+00:00",
+ "last_scrape": "2026-12-22T10:02:34+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -471,6 +471,18 @@
    "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 310.000 € Casa indipendente in vendita a Figline e Incisa Valdarno, Ponte agli Stolli via Del Valico 1 9 loc. 9 locali 247 mq 2 bagni multipiano Multipiano",
    "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 310.000 € Casa indipendente in vendita a Figl…",
    "url": "https://ideale.remax.it/vendita-casa-indipendente/figline-e-incisa-valdarno/ponte-agli-stolli-31451015-413"
+  },
+  "07404165ebad6f47": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-22T09:58:43+00:00",
+   "id": "07404165ebad6f47",
+   "mq": 880,
+   "price": 395000,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità Cod. 1226 Villa in vendita a Figline e Incisa Valdarno Figline e Incisa Valdarno Restone Esclusiva villetta indipendente in stile toscano con ampio giardino – Classe A A pochi minuti dal centro di Figline Valdarno, all'interno di un affascinante complesso colonico sapientemente recuperato, proponiamo una splendida villetta terratetto libera su più lati, immersa nella quiete e cir…",
+   "title": "Villa in vendita a Figline e Incisa Valdarno",
+   "url": "https://www.colli-toscani.com/i-1891-vendita-villa-figline-e-incisa-valdarno-restone/"
   },
   "07865c42299e8a29": {
    "also_on": [],
@@ -11759,6 +11771,18 @@
    "title": "APPARTAMENTO in VENDITA",
    "url": "https://www.blustudioimmobiliare.it/APPARTAMENTO-VENDITA-FIGLINE-E-INCISA-VALDARNO-_235010.html"
   },
+  "befa8b2e9533d105": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-22T09:58:39+00:00",
+   "id": "befa8b2e9533d105",
+   "mq": null,
+   "price": 118000,
+   "source": "Abita",
+   "text": "9936 Appartamento Gaiole in Chianti 95 m 2 ingresso indipendente RIF. 9936 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 Gaiole in Chianti, nel centro del paese, vi proponiamo vendita caratteristico 4 locali 2 camere 2 bagni 95 m 2 € 118.000 Novità",
+   "title": "Appartamento Gaiole in Chianti",
+   "url": "https://www.abitaimmobiliare.com/immobili/9936-appartamento-gaiole-in-chianti-gaiole-in-chianti-95mq/"
+  },
   "bf0167b061b9f88c": {
    "also_on": [],
    "comune": "San Giovanni Valdarno",
@@ -15046,6 +15070,18 @@
    "text": "Commercial REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Fabio Marianaccio 990.000 € Azienda agricola in vendita a San Giovanni Valdarno, Campagna 17 loc. 17 locali 1k+ mq 1557 mq 6 bagni edificio Edificio",
    "title": "Commercial REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Fabio Marianaccio 990.000 € Azienda agricola in ven…",
    "url": "https://ideale.remax.it/vendita-azienda-agricola/san-giovanni-valdarno/campagna-31451057-7"
+  },
+  "fd7c7290a82a2f4d": {
+   "also_on": [],
+   "comune": "Cavriglia",
+   "first_seen": "2026-12-22T09:58:39+00:00",
+   "id": "fd7c7290a82a2f4d",
+   "mq": null,
+   "price": 338000,
+   "source": "Abita",
+   "text": "9938 Appartamento Cavriglia NOSTRA ESCLUSIVA 155 m 2 con giardino privato e garage Castelnuovo dei Sabbioni, proponiamo in vendita IN ESCLUSIVA uno splendido terratetto angolare in villetta bifamiliare finemente ristrutturato con materiali e finiture di 5 locali 3 camere 3 bagni 155 m 2 1 € 338.000 Consigliato Novità",
+   "title": "Appartamento Cavriglia",
+   "url": "https://www.abitaimmobiliare.com/immobili/9938-appartamento-cavriglia-castelnuovo-dei-sabbioni-155mq/"
   },
   "fdc22ae00e876d15": {
    "also_on": [],
