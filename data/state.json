@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-22T10:02:34+00:00",
+ "last_scrape": "2026-12-22T17:32:01+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -3581,6 +3581,18 @@
    "text": "850.000 € Villa in vendita a San Giovanni Valdarno SAN GIOVANNI V.NO immediata periferia, vendesi villa indipendente si recente edificazione, composta… Scopri di più",
    "title": "Villa in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2286/"
+  },
+  "3af92b379309a2a9": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-22T17:30:00+00:00",
+   "id": "3af92b379309a2a9",
+   "mq": 50,
+   "price": 124000,
+   "source": "Tecnocasa Studio Valdarno",
+   "text": "Virtual tour € 124.000 Quadrilocale in vendita Reggello, Piazza Potente 4 locali 50 Mq 1 bagno",
+   "title": "Virtual tour € 124.000 Quadrilocale in vendita Reggello, Piazza Potente 4 locali 50 Mq 1 bagno",
+   "url": "https://figlineeincisavaldarno1.tecnocasa.it/reggello/appartamenti-in-vendita-61315507"
   },
   "3b27c33d3ef11647": {
    "also_on": [],
@@ -10547,6 +10559,18 @@
    "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 290.000 € Casa indipendente in vendita a Cavr…",
    "url": "https://ideale.remax.it/vendita-casa-indipendente/cavriglia/campagna-31451015-407"
   },
+  "a97ebc96d22c2846": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-22T17:31:37+00:00",
+   "id": "a97ebc96d22c2846",
+   "mq": 81,
+   "price": 200000,
+   "source": "Soges",
+   "text": "Vendita 200.000 € Appartamento San Giovanni Valdarno 2 Camere 1 Bagno 81 mq",
+   "title": "Vendita 200.000 € Appartamento San Giovanni Valdarno 2 Camere 1 Bagno 81 mq",
+   "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-san-giovanni-valdarno-50784/"
+  },
   "a9abd03f1fcd08ad": {
    "also_on": [],
    "comune": "Radda in Chianti",
@@ -12922,6 +12946,18 @@
    "text": "Vendita € 440.000 Figline e Incisa Valdarno 262 mq - 3 Camere - 3 Bagni Villetta bifamiliare Rif. E/2000 FIGLINE V. NO (Cesto) NOSTRA ESCLUSIVA: In zona tranquilla vendesi bellissimma villetta caposchiera mq. 225 circa calpestabili escluso aree scoperte, di recente costruzione, finita e rifinita in ogni sua...",
    "title": "Villetta bifamiliare in vendita a Figline e Incisa Valdarno",
    "url": "https://www.europa92immobiliare.it/i-30745857-vendita-villetta-bifamiliare-figline-e-incisa-valdarno/"
+  },
+  "d18d9db58cce4042": {
+   "also_on": [],
+   "comune": "Bucine",
+   "first_seen": "2026-12-22T17:29:57+00:00",
+   "id": "d18d9db58cce4042",
+   "mq": null,
+   "price": 98000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Spazioso Appartamento in Vendita a Bucine – Capannole Bucine rif: 8718 137 3 5 1 € 98.000 dettagli",
+   "title": "Spazioso Appartamento in Vendita a Bucine – Capannole",
+   "url": "https://centroimmobiliare.com/immobili/spazioso-appartamento-in-vendita-a-bucine-capannole/"
   },
   "d21691a662d9aace": {
    "also_on": [],
