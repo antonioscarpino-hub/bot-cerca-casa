@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-23T17:11:15+00:00",
+ "last_scrape": "2026-12-23T22:02:04+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -3389,6 +3389,18 @@
    "text": "in Vendita",
    "title": "Villette a schiera in vendita a Figline e Incisa Valdarno",
    "url": "https://www.colli-toscani.com/i-1748-vendita-villette-a-schiera-figline-e-incisa-valdarno-centro/"
+  },
+  "37f9e1968a7d0011": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-23T22:01:24+00:00",
+   "id": "37f9e1968a7d0011",
+   "mq": null,
+   "price": null,
+   "source": "Immobiliare Zaffira",
+   "text": "VENDITA Appartamento Montevarchi (AR)",
+   "title": "VENDITA Appartamento Montevarchi (AR)",
+   "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=903"
   },
   "38197dca8ebaf8b1": {
    "also_on": [],
