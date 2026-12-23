@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-23T02:57:48+00:00",
+ "last_scrape": "2026-12-23T09:47:44+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -8877,6 +8877,18 @@
    "title": "COLONICA in VENDITA",
    "url": "https://www.blustudioimmobiliare.it/colonica-vendita-figline-e-incisa-valdarno-stecco_264445.html"
   },
+  "8d3ac4536747e6fe": {
+   "also_on": [],
+   "comune": "Loro Ciuffenna",
+   "first_seen": "2026-12-23T09:45:23+00:00",
+   "id": "8d3ac4536747e6fe",
+   "mq": null,
+   "price": 290000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Casa singola con annessi e ampio terreno nei pressi di Loro Ciuffenna Loro Ciuffenna rif: 8719 320 3 12 1 € 290.000 dettagli",
+   "title": "Casa singola con annessi e ampio terreno nei pressi di Loro Ciuffenna",
+   "url": "https://centroimmobiliare.com/immobili/casa-singola-con-annessi-e-ampio-terreno-nei-pressi-di-loro-ciuffenna/"
+  },
   "8d484b0964446ae4": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -12347,6 +12359,18 @@
    "title": "VENDITA Terratetto Cavriglia (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=179"
   },
+  "c7640190614e87f9": {
+   "also_on": [],
+   "comune": "Castelfranco Piandiscò",
+   "first_seen": "2026-12-23T09:47:24+00:00",
+   "id": "c7640190614e87f9",
+   "mq": 138,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Appartamento Castelfranco Piandiscò 138 mq con giardino privato e garage Montalpero, comune di Castelfranco Piandiscò, in bifamiliare appartamento di ampia metratura posto al piano primo ed ultimo con ingresso indipendente. L’immobile 138 mq 5 locali 3 camere 2981 € 148.000 Novità",
+   "title": "Appartamento Castelfranco Piandiscò",
+   "url": "https://www.studio21immobiliare.it/immobile/2981-appartamento-castelfranco-piandisco-montalpero-138mq/"
+  },
   "c77f6c7ecd8ae3bc": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -14974,6 +14998,18 @@
    "text": "Vendita â¬ 500.000 MC 22119 PUNTA ALA panoramico CASTIGLIONE DELLA PESCAIA - APPARTAMENTO PANORAMICO A PUNTA ALA CON POSTO AUTO Castiglione della Pescaia Zona Punta Ala APPARTAMENTO PANORAMICO A PUNTA ALA CON VISTA SUL PORTO E SUL MARE Nel cuore dellâesclusiva localitÃ di Punta Ala, rinomata per il suo elegante porto ... 100 Mq - 5 Vani 3 3",
    "title": "CASTIGLIONE DELLA PESCAIA - APPARTAMENTO PANORAMICO A PUNTA ALA CON POSTO AUTO",
    "url": "https://www.real-estate-toscana.com/web/immobile_dettaglio.asp?cod_annuncio=2572006&language=ita"
+  },
+  "fb60352bb4d42ce4": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-23T09:47:24+00:00",
+   "id": "fb60352bb4d42ce4",
+   "mq": 110,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Appartamento Figline e Incisa Valdarno 110 mq Figline e Incisa Valdarno, nel centro storico del paese, a due passi dai principali servizi, bell’appartamento di 100mq circa oltre ampia e caratteristica cantina 110 mq 4 locali 2 camere 2982 € 210.000 Novità",
+   "title": "Appartamento Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2982-appartamento-figline-e-incisa-valdarno-centro-figline-valdarno-110mq/"
   },
   "fb93ecbb7ccb9595": {
    "also_on": [],
