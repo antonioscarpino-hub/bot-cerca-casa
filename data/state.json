@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-23T22:02:04+00:00",
+ "last_scrape": "2026-12-24T02:29:00+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -8349,6 +8349,18 @@
    "title": "Splendida villa panoramica con ampio terreno a Loro Ciuffenna ESCLUSIVA",
    "url": "https://centroimmobiliare.com/immobili/splendida-villa-panoramica-con-ampio-terreno-a-loro-ciuffenna-esclusiva/"
   },
+  "83764b121e95b2b8": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-24T02:28:56+00:00",
+   "id": "83764b121e95b2b8",
+   "mq": null,
+   "price": 100000,
+   "source": "Valdarno Affari",
+   "text": "Appartamento in vendita a San Giovanni Valdarno 0 100.000 € Vendita",
+   "title": "Appartamento in vendita a San Giovanni Valdarno",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2418/"
+  },
   "83fd3ad50338ab3e": {
    "also_on": [],
    "comune": "Terranuova Bracciolini",
@@ -12106,6 +12118,18 @@
    "text": "Vendita 310.000 € Appartamento Reggello - Cancelli 2 Camere 2 Bagni 125 mq",
    "title": "Vendita 310.000 € Appartamento Reggello - Cancelli 2 Camere 2 Bagni 125 mq",
    "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50716/"
+  },
+  "c3338ff2be9e0515": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-24T02:28:56+00:00",
+   "id": "c3338ff2be9e0515",
+   "mq": null,
+   "price": 117000,
+   "source": "Valdarno Affari",
+   "text": "Appartamento in vendita a San Giovanni Valdarno 0 117.000 € Vendita",
+   "title": "Appartamento in vendita a San Giovanni Valdarno",
+   "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2419/"
   },
   "c35c708b0f8311a0": {
    "also_on": [],
