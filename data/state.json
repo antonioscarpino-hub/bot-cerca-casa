@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-25T02:21:11+00:00",
+ "last_scrape": "2026-12-25T09:18:13+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -6629,6 +6629,18 @@
    "text": "170.000 € Casa di campagna in vendita a San Giovanni Valdarno San Giovanni Valdarno, in campagna (lato Fornaci), vendiamo casa di campagna semi-indipendente… Scopri di più",
    "title": "Casa di campagna in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2368/"
+  },
+  "67cbc164ba6870b9": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-25T09:16:01+00:00",
+   "id": "67cbc164ba6870b9",
+   "mq": null,
+   "price": 190000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita NOSTRA ESCLUSIVA Appartamento Pentalocale in Vendita a Montevarchi – Zona Ipercoop Montevarchi rif: 8725 110 3 5 2 € 190.000 dettagli",
+   "title": "NOSTRA ESCLUSIVA Appartamento Pentalocale in Vendita a Montevarchi – Zona Ipercoop",
+   "url": "https://centroimmobiliare.com/immobili/nostra-esclusiva-appartamento-pentalocale-in-vendita-a-montevarchi-zona-ipercoop/"
   },
   "6810ef321dfc38c9": {
    "also_on": [],
