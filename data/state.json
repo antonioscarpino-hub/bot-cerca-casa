@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-28T08:53:46+00:00",
+ "last_scrape": "2026-12-28T19:58:30+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -4637,6 +4637,18 @@
    "text": "Vendita 210.000 € Appartamento Reggello - Centro 2 Camere 1 Bagno 90 mq",
    "title": "Vendita 210.000 € Appartamento Reggello - Centro 2 Camere 1 Bagno 90 mq",
    "url": "https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50635/"
+  },
+  "4bbd025d641205db": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-28T19:55:12+00:00",
+   "id": "4bbd025d641205db",
+   "mq": null,
+   "price": null,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità",
+   "title": "Terreno edificabile in vendita a Figline e Incisa Valdarno",
+   "url": "https://www.colli-toscani.com/i-1898-vendita-terreno-edificabile-figline-e-incisa-valdarno-centro/"
   },
   "4bd417e27c3de46d": {
    "also_on": [],
@@ -12010,6 +12022,18 @@
    "text": "VENDITA Terratetto Bucine (AR)",
    "title": "VENDITA Terratetto Bucine (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=702"
+  },
+  "c06de0fe47666b68": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-28T19:56:31+00:00",
+   "id": "c06de0fe47666b68",
+   "mq": 1000,
+   "price": 110000,
+   "source": "Studio Immobiliare Balsimelli",
+   "text": "Primo piano Montevarchi, Zona Noferi Montevarchi Appartamenti 4 vani Zona Noferi, vendesi appartamento posto al secondo ed ultimo piano, composto da cucina abitabile, 3 camere, 2 bagni e ripostiglio. Completano la proprietà due ampie cantine poste al piano terreno e circa 1000 mq di resede/terreno agricolo posto sul retro dell'edificio. Libero subito. Classe G. Euro 110.000 trattabili. 110.000€ 10…",
+   "title": "Primo piano Montevarchi, Zona Noferi Montevarchi Appartamenti 4 vani Zona Noferi, vendesi appartamento posto al secondo…",
+   "url": "https://www.immobiliarebalsimelli.net/immobili/montevarchi-817-1492"
   },
   "c0b7c35ed73160cf": {
    "also_on": [],
