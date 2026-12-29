@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-28T19:58:30+00:00",
+ "last_scrape": "2026-12-29T02:55:31+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -2703,6 +2703,18 @@
    "text": "VENDITA Complesso colonico Castelfranco di Sopra (AR)",
    "title": "VENDITA Complesso colonico Castelfranco di Sopra (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=438"
+  },
+  "2c50b8e529d02a97": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-29T02:52:19+00:00",
+   "id": "2c50b8e529d02a97",
+   "mq": 54,
+   "price": 65000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 65.000 Negozio in vendita Montevarchi, Piazza raffaello magiotti 3 locali 54 Mq",
+   "title": "€ 65.000 Negozio in vendita Montevarchi, Piazza raffaello magiotti 3 locali 54 Mq",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/montevarchi/negozio-in-vendita-61316817"
   },
   "2c5aceaf5364c817": {
    "also_on": [],
@@ -10606,6 +10618,18 @@
    "text": "Colonica Cavriglia 365 mq con giardino privato e garage Castelnuovo dei Sabbioni, ampia colonica completamente indipendente oltre annessi e terreno (uliveta – bosco – seminativo) di circa 4 ettari. Accesso da 365 mq 13 locali 3 camere 2959 € 890.000 Novità",
    "title": "Colonica Cavriglia",
    "url": "https://www.studio21immobiliare.it/immobile/2959-colonica-cavriglia-castelnuovo-dei-sabbioni-365mq/"
+  },
+  "a9423c7089dcb92c": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-29T02:52:19+00:00",
+   "id": "a9423c7089dcb92c",
+   "mq": 90,
+   "price": 25000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 25.000 Attività in vendita Figline E Incisa Valdarno, Via Fratelli Rosselli - Matassino 4 locali 90 Mq 1 bagno",
+   "title": "€ 25.000 Attività in vendita Figline E Incisa Valdarno, Via Fratelli Rosselli - Matassino 4 locali 90 Mq 1 bagno",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/figline-e-incisa-valdarno/attivita-in-vendita-61316741"
   },
   "a9597e84048b05b5": {
    "also_on": [],
