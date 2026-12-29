@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-29T10:45:00+00:00",
+ "last_scrape": "2026-12-29T18:44:20+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -5153,6 +5153,18 @@
    "text": "12 9820 Appartamento Loro Ciuffenna 65 m 2 ingresso indipendente RIF. 9820 – Per maggiori info contattare sede di Montevarchi tel. 055.93.33.734 POGGIO DI LORO – CASA CON INGRESSO INDIPENDENTE, TERRAZZA ABITABILE E CANTINA Nel 4 locali 2 camere 1 bagno 65 m 2 € 70.000 Novità",
    "title": "Appartamento Loro Ciuffenna",
    "url": "https://www.abitaimmobiliare.com/immobili/9820-appartamento-loro-ciuffenna-poggio-di-loro-65mq/"
+  },
+  "51c74e9ff98445a1": {
+   "also_on": [],
+   "comune": "San Giovanni Valdarno",
+   "first_seen": "2026-12-29T18:41:13+00:00",
+   "id": "51c74e9ff98445a1",
+   "mq": 180,
+   "price": 225000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 225.000 Negozio in vendita San Giovanni Valdarno, Via Roma 3 locali 180 Mq 1 bagno",
+   "title": "€ 225.000 Negozio in vendita San Giovanni Valdarno, Via Roma 3 locali 180 Mq 1 bagno",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/san-giovanni-valdarno/negozio-in-vendita-61316776"
   },
   "51f9c8bcf9e2f935": {
    "also_on": [],
