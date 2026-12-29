@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-29T02:55:31+00:00",
+ "last_scrape": "2026-12-29T10:45:00+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -5225,6 +5225,18 @@
    "text": "9851 Appartamento San Giovanni Valdarno NOSTRA ESCLUSIVA 150 m 2 con giardino privato San Giovanni Valdarno – Zona Oltrarno | Nostra esclusiva In tranquilla zona residenziale, proponiamo in vendita appartamento in palazzina bifamiliare, dotato di 6 locali 3 camere 1 bagno 150 m 2 1 € 124.000 Consigliato Novità",
    "title": "Appartamento San Giovanni Valdarno",
    "url": "https://www.abitaimmobiliare.com/immobili/9851-appartamento-san-giovanni-valdarno-oltrarno-150mq/"
+  },
+  "5263d1ff78f1750e": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2026-12-29T10:41:38+00:00",
+   "id": "5263d1ff78f1750e",
+   "mq": 2600,
+   "price": 1500000,
+   "source": "Tecnocasa Impresa Valdarno",
+   "text": "€ 1.500.000 Laboratorio in vendita Reggello, Via dei Ciliegi - Ciliegi 15 locali 2600 Mq 6 bagni",
+   "title": "€ 1.500.000 Laboratorio in vendita Reggello, Via dei Ciliegi - Ciliegi 15 locali 2600 Mq 6 bagni",
+   "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/reggello/laboratorio-in-vendita-61245476"
   },
   "529b4dcab7f8bab9": {
    "also_on": [],
@@ -13486,6 +13498,18 @@
    "text": "Vendita 148.000 € Villa A Schiera via Secchieta Montemignaio Montemignaio Villetta a schiera situata in ottima posizione panoramica, a circa 15 min. da Vallombrosa, immersa n... Vedi Dettagli",
    "title": "cerca Montemignaio VILLA A SCHIERA VENDITA",
    "url": "https://www.immobiliaresandonato.it/immobile-montemignaio_vendita_villa-a-schiera_91848.html"
+  },
+  "dbdc3b8964b51590": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-29T10:41:30+00:00",
+   "id": "dbdc3b8964b51590",
+   "mq": null,
+   "price": 235000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita NOSTRA ESCLUSIVA Elegante Appartamento in Vendita a Terranuova Bracciolini Terranuova Bracciolini rif: 8725 115 2 4 1 € 235.000 dettagli",
+   "title": "NOSTRA ESCLUSIVA Elegante Appartamento in Vendita a Terranuova Bracciolini",
+   "url": "https://centroimmobiliare.com/immobili/nostra-esclusiva-elegante-appartamento-in-vendita-a-terranuova-bracciolini/"
   },
   "dc0796a0384f9294": {
    "also_on": [],
