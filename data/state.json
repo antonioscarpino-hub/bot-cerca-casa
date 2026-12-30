@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-30T15:01:53+00:00",
+ "last_scrape": "2026-12-30T21:17:55+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -7102,7 +7102,9 @@
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-1755/"
   },
   "6e4e2d435d8d3e73": {
-   "also_on": [],
+   "also_on": [
+    "Soges: https://www.soges.it/prodotto/appartamento-in-vendita-a-reggello-50774/"
+   ],
    "comune": "Reggello",
    "first_seen": "2026-11-27T14:07:30+00:00",
    "id": "6e4e2d435d8d3e73",
