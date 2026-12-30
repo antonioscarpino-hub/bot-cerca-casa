@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-30T00:22:55+00:00",
+ "last_scrape": "2026-12-30T07:00:01+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -9141,6 +9141,18 @@
    "title": "Affascinante terratetto panoramica Loro Ciuffenna 10 minuti",
    "url": "https://centroimmobiliare.com/immobili/affascinante-terratetto-panoramica-loro-ciuffenna-10-minuti/"
   },
+  "8ef1f51f6eb677e4": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-30T06:56:37+00:00",
+   "id": "8ef1f51f6eb677e4",
+   "mq": null,
+   "price": 189000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Terranuova Braccioli zona Pernina Terranuova Bracciolini rif: 8720 83 2 3 1 € 189.000 dettagli",
+   "title": "Terranuova Braccioli zona Pernina",
+   "url": "https://centroimmobiliare.com/immobili/terranuova-braccioli-zona-pernina/"
+  },
   "8f43f030f148e4f8": {
    "also_on": [],
    "comune": "Montevarchi",
@@ -14050,6 +14062,18 @@
    "text": "A1077 Vendita 15 immobile lbero su tre lati con annesso e terreni In vendita a Terranuova Bracciolini Zona Centro In vendita a Terranuova Bracciolini, proponiamo un interessante immobile, ideale per famiglie o per chi cerca ampi spazi. L'immobile si sviluppa su tre livelli, offrendo una distribuzione degli spazi funzionale e versatile. Al piano terra troviamo un locale uso taverna ed un locale gar…",
    "title": "immobile lbero su tre lati con annesso e terreni",
    "url": "https://www.tdsimmobiliare.it/web/immobile_dettaglio.asp?cod_annuncio=2584227&language=ita"
+  },
+  "e52cdcc5fbef25ef": {
+   "also_on": [],
+   "comune": "Terranuova Bracciolini",
+   "first_seen": "2026-12-30T06:56:37+00:00",
+   "id": "e52cdcc5fbef25ef",
+   "mq": null,
+   "price": 235000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita NOSTRA ESCLUSIVA Elegante Appartamento in Vendita a Terranuova Bracciolini Terranuova Bracciolini rif: 8726 115 2 4 1 € 235.000 dettagli",
+   "title": "NOSTRA ESCLUSIVA Elegante Appartamento in Vendita a Terranuova Bracciolini",
+   "url": "https://centroimmobiliare.com/immobili/nostra-esclusiva-elegante-appartamento-in-vendita-a-terranuova-bracciolini-2/"
   },
   "e58c89ac31152e5a": {
    "also_on": [],
