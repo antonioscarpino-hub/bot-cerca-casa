@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-31T01:50:00+00:00",
+ "last_scrape": "2026-12-31T09:13:16+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -1575,6 +1575,18 @@
    "text": "VENDITA Terratetto Montevarchi (AR)",
    "title": "VENDITA Terratetto Montevarchi (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=895"
+  },
+  "186daac9f917d64f": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2026-12-31T09:12:55+00:00",
+   "id": "186daac9f917d64f",
+   "mq": 155,
+   "price": null,
+   "source": "Studio 21 Immobiliare",
+   "text": "Appartamento Figline e Incisa Valdarno IN EVIDENZA 155 mq con giardino privato e posto auto NOSTRA ESCLUSIVA – FIGLINE VALDARNO, nel cuore del paese, bellissimo appartamento ristrutturato con giardino privato e 2 posti auto. Ampio ingresso, salone doppio 155 mq 5 locali 3 camere 2984 € 395.000 Novità",
+   "title": "Appartamento Figline e Incisa Valdarno",
+   "url": "https://www.studio21immobiliare.it/immobile/2984-appartamento-figline-e-incisa-valdarno-centro-figline-valdarno-155mq/"
   },
   "18e896bbe59c963d": {
    "also_on": [],
@@ -8230,6 +8242,18 @@
    "text": "€ 1.400.000 Capannone in vendita Rignano Sull'Arno, Via castellonchio 10 locali 3300 Mq 7 bagni",
    "title": "€ 1.400.000 Capannone in vendita Rignano Sull'Arno, Via castellonchio 10 locali 3300 Mq 7 bagni",
    "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/rignano-sull-arno/capannone-in-vendita-61297586"
+  },
+  "8077966509c788e5": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2026-12-31T09:09:26+00:00",
+   "id": "8077966509c788e5",
+   "mq": null,
+   "price": 95000,
+   "source": "Centro Immobiliare Valdarno",
+   "text": "Vendita Montevarchi zona centrale Montevarchi rif: 8722 115 € 95.000 dettagli",
+   "title": "Montevarchi zona centrale",
+   "url": "https://centroimmobiliare.com/immobili/montevarchi-zona-centrale-11/"
   },
   "80a0dd590c4be216": {
    "also_on": [],
