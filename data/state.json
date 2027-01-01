@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2026-12-31T22:54:40+00:00",
+ "last_scrape": "2027-01-01T03:43:41+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -3039,6 +3039,18 @@
    "text": "Villa Unifamiliare Figline e Incisa Valdarno 200 mq con giardino privato e garage Figline Valdarno – nei pressi della stazione, villa libera su quattro lati composta da soggiorno ampio con camino, cucina, disimpegno, due camere da letto e doppi 200 mq 7 locali 3 camere 2950 € 590.000 Novità",
    "title": "Villa Unifamiliare Figline e Incisa Valdarno",
    "url": "https://www.studio21immobiliare.it/immobile/2950-villa-unifamiliare-figline-e-incisa-valdarno-stazione-figline-valdarno-200mq/"
+  },
+  "314fcab66a506198": {
+   "also_on": [],
+   "comune": "Montevarchi",
+   "first_seen": "2027-01-01T03:40:36+00:00",
+   "id": "314fcab66a506198",
+   "mq": 700,
+   "price": 257000,
+   "source": "RE/MAX Ideale 2",
+   "text": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 257.000 € Azienda agricola in vendita a Montevarchi, Levanella Via di Buresta Montevarchi snc 1 loc. 1 locali 700 mq 0 bagni p. terra Piano terra",
+   "title": "REMAX Ideale - San Giovanni Valdarno Piazza della Libertà Angelo Mirabelli 257.000 € Azienda agricola in vendita a Monte…",
+   "url": "https://ideale.remax.it/vendita-azienda-agricola/montevarchi/levanella-31451041-120"
   },
   "31716eeb97391e56": {
    "also_on": [],
