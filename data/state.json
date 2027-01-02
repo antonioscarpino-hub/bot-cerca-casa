@@ -12,7 +12,7 @@
    "min_mq": null
   }
  },
- "last_scrape": "2027-01-02T07:55:59+00:00",
+ "last_scrape": "2027-01-02T15:19:25+00:00",
  "listings": {
   "005d7a16686e6892": {
    "also_on": [],
@@ -253,6 +253,18 @@
    "text": "",
    "title": "dettaglio.php?id=391",
    "url": "https://www.immobiliare-firenze.com/it/dettaglio.php?id=391"
+  },
+  "03c8b18bd5a1cb5e": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "03c8b18bd5a1cb5e",
+   "mq": 120,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2661 Vendita 47 Appartamento da ristrutturare a Figline e Incisa Valdarno In vendita a Figline e Incisa Valdarno Zona Incisa in Val d'Arno RIF: A/2661 Figline e Incisa Valdarno ,nel centro di Incisa Valdarno proponiamo in vendita appartamento posto al primo ed ultimo piano in piccola palazzina , con ingresso a due, soggiorno doppio con stufa a legna, cucina con terrazza abitabile corredata di an…",
+   "title": "Appartamento <span class=condizioni>da ristrutturare</span> a Figline e Incisa Valdarno",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2511781&language=ita"
   },
   "03cb1666ac656e8a": {
    "also_on": [],
@@ -1179,6 +1191,18 @@
    "text": "Casa in pietra indipendente con due appartamenti, terreno e capanna in vendita a Gaiole in Chianti Trattabili 295.000 €",
    "title": "Casa in pietra indipendente con due appartamenti, terreno e capanna in vendita a Gaiole in Chianti Trattabili 295.000 €",
    "url": "https://www.chiantipropertygroup.com/immobili/casa-in-pietra-indipendente-con-due-appartamenti-terreno-e-capanna-in-vendita-a-gaiole-in-chianti/"
+  },
+  "1250851d2cf3cf08": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "1250851d2cf3cf08",
+   "mq": 196,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2662 Vendita 36 Villa ottime condizioni a Reggello In vendita a Reggello Zona Cancelli RIF. A/2662 Nel comune di Reggello ,in posizione dominante , silenziosa, ma vicina a tutti i principali servizi proponiamo in vendita splendida villa singola in ottime condizioni generali, al piano terreno salone triplo con camino in pietra, cucina con dispensa e forno per le pizze, due camere da 196 Mq - 7 Va…",
+   "title": "Villa <span class=condizioni>ottime condizioni</span> a Reggello",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2512599&language=ita"
   },
   "1258cec198f519e1": {
    "also_on": [],
@@ -3654,6 +3678,18 @@
    "title": "€ 220.000 Complesso in vendita Figline E Incisa Valdarno, Firenze Via nazionale - Incisa In Val D'Arno 11 locali 550 Mq…",
    "url": "https://figlineeincisavaldarno1.tecnocasaimpresa.it/figline-e-incisa-valdarno/complesso-in-vendita-61194167"
   },
+  "3b956494f1e6644c": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "3b956494f1e6644c",
+   "mq": 80,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2708 Vendita 35 Appartamento indipendente ottime condizioni a Figline e Incisa Valdarno In vendita a Figline e Incisa Valdarno Zona Palazzolo Rif.A/2708 Loc.Palazzolo nel comune di Figline e Incisa Valdarno, proponiamo ottimo terratetto con ingresso indipendente composto al piano terreno da ingresso-soggiorno con camino a legna, cucina abitabile con ripostiglio, mediante scala interna saliamo al…",
+   "title": "Appartamento indipendente <span class=condizioni>ottime condizioni</span> a Figline e Incisa Valdarno",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2571284&language=ita"
+  },
   "3ba5effa748bdc4e": {
    "also_on": [],
    "comune": "San Giovanni Valdarno",
@@ -4709,6 +4745,18 @@
    "text": "Case in vendita Incisa Valdarno",
    "title": "Case-in-vendita-Incisa-Valdarno",
    "url": "https://www.blustudioimmobiliare.it/-Case-in-vendita-Incisa-Valdarno_2849.html"
+  },
+  "4c23dca58adbe34b": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "4c23dca58adbe34b",
+   "mq": 220,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2668 Vendita 21 Appartamento a Figline e Incisa Valdarno In vendita a Figline e Incisa Valdarno Zona Centro Figline RIF: A/2668 Figline e Incisa Valdarno, in Figline Valdarno non distante dal centro del paese e vicino a tutti i servizi , appartamento di grande metratura ,mq 220 c.a. L'immobile risulta dalla fusione di DUE UNITA' IMMOBILIARI operata al tempo della sua realizzazione mantenendo due…",
+   "title": "Appartamento <span class=condizioni></span> a Figline e Incisa Valdarno",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2527956&language=ita"
   },
   "4c559fadb43267b6": {
    "also_on": [],
@@ -6101,6 +6149,18 @@
    "text": "VENDITA Appartamento Figline Valdarno (FI)",
    "title": "VENDITA Appartamento Figline Valdarno (FI)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=343"
+  },
+  "5e541989620c7a4b": {
+   "also_on": [],
+   "comune": "Cavriglia",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "5e541989620c7a4b",
+   "mq": 320,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "a/2667 Vendita 32 Rustico casale a Cavriglia In vendita a Cavriglia Zona Castelnuovo dei Sabbioni RIF . A/2667 Cavriglia, vicinanze , proponiamo in vendita, casa rurale di circa 320 mq , posta in aperta campagna ma prossima al centro abitato, libera su 3 lati. L'immobile risulta diviso in due appartamenti posti al piano primo, di cui: un appartamento composto da: ampia cucina , soggiorno e 320 Mq…",
+   "title": "Rustico casale <span class=condizioni></span> a Cavriglia",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2522505&language=ita"
   },
   "5ed7954c54b70de2": {
    "also_on": [],
@@ -9755,6 +9815,18 @@
    "title": "VENDITA Porzione di colonica Terranuova Bracciolini (AR)",
    "url": "https://www.immobiliarezaffira.com/sito/SchedaImmobile.asp?id=175"
   },
+  "9700f2056a9edb53": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "9700f2056a9edb53",
+   "mq": 138,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "a/2669 Vendita 34 Appartamento ristrutturato a Reggello In vendita a Reggello Zona i Ciliegi RIF, A/2669 Reggello, prossimo al casello autostradale 19 Incisa Valdarno-Reggello - al primo piano di medio condominio proponiamo in vendita appartamento recentemente, completamente, ristrutturato cosÃ¬ composto : ingresso, soggiorno con camino e accesso al terrazzino, cucina abitabile con isola 138 Mq -…",
+   "title": "Appartamento <span class=condizioni>ristrutturato</span> a Reggello",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2528780&language=ita"
+  },
   "97149040953c65e6": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -10176,6 +10248,18 @@
    "text": "310.000 € Porzione in vendita a San Giovanni Valdarno San Giovanni Valdarno, a circa 4 km dal paese circondato dalla campagna,… Scopri di più",
    "title": "Porzione in vendita a San Giovanni Valdarno",
    "url": "https://www.valdarnoaffari.net/immobili/immobile-rif-2359/"
+  },
+  "9f0b4730429fbfee": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "9f0b4730429fbfee",
+   "mq": 60,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2707 Vendita 15 Appartamento a Figline e Incisa Valdarno In vendita a Figline e Incisa Valdarno Zona Figline Valdarno Rif. A/2707 Figline Valdarno, zona centrale, nelle vicinanze della stazione di tutti i principali servizi, proponiamo ottimo appartamento di tre ampi vani, ultimo piano di un piccolissimo condominio con facciate rifatte di recente. L'immobile recentemente Ã¨ stato oggetto di una…",
+   "title": "Appartamento <span class=condizioni></span> a Figline e Incisa Valdarno",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2571268&language=ita"
   },
   "9f45d3c1bb5ede71": {
    "also_on": [],
@@ -13009,6 +13093,18 @@
    "title": "Appartamento San Giovanni Valdarno",
    "url": "https://www.abitaimmobiliare.com/immobili/9881-appartamento-san-giovanni-valdarno-bani-105mq/"
   },
+  "cce954fa9a0ba61a": {
+   "also_on": [],
+   "comune": "Figline e Incisa Valdarno",
+   "first_seen": "2027-01-02T15:14:23+00:00",
+   "id": "cce954fa9a0ba61a",
+   "mq": null,
+   "price": null,
+   "source": "Colli Toscani Immobiliare",
+   "text": "in Vendita Novità",
+   "title": "Casa colonica in vendita a Figline e Incisa Valdarno",
+   "url": "https://www.colli-toscani.com/i-1895-vendita-casa-colonica-figline-e-incisa-valdarno-stecco/"
+  },
   "ccf76f1f153b6aa9": {
    "also_on": [],
    "comune": "Figline e Incisa Valdarno",
@@ -13572,6 +13668,18 @@
    "text": "in Vendita Cod. 1102 Terreno Agricolo in vendita a Reggello Reggello Montanino-Prulli Questo terreno agricolo in vendita si trova nella pittoresca zona di Montanino-Prulli, nel comune di Reggello. Si estende su una superficie totale di 11.000 metri quadrati, interamente destinati ad attività agricole.Il terreno è caratterizzato da una conformazione pianeggiante, ideale per coltivazioni di vario ge…",
    "title": "Terreno Agricolo in vendita a Reggello",
    "url": "https://www.colli-toscani.com/i-1767-vendita-terreno-agricolo-reggello-montanino-prulli/"
+  },
+  "d9b2d06970e7bebe": {
+   "also_on": [],
+   "comune": "Reggello",
+   "first_seen": "2027-01-02T15:19:24+00:00",
+   "id": "d9b2d06970e7bebe",
+   "mq": 150,
+   "price": null,
+   "source": "Valdarno Casa",
+   "text": "A/2660 Vendita 15 Terratetto ottime condizioni a Reggello In vendita a Reggello Zona Cascia RIF: A/2660 NOSTRA ESCLUSIVA, Reggello, in localitÃ Cascia proponiamo bella villetta a schiera di recente costruzione, trattasi di terratetto su tre livelli con accesso da resede esclusivo, cosi articolato : al piano terra da soggiorno con termo camino, cucina con affaccio sul terrazzo e servizio 150 Mq - 5…",
+   "title": "Terratetto <span class=condizioni>ottime condizioni</span> a Reggello",
+   "url": "https://www.valdarnocasa.it/web/immobile_dettaglio.asp?cod_annuncio=2510002&language=ita"
   },
   "da90e1e4a8c2b876": {
    "also_on": [],
